@@ -1,0 +1,8 @@
+{
+  "name": "Hays+Sons Operations Suite",
+  "description": "Multi-workspace restoration operations PWA for Hays+Sons Complete Restoration (Fort Wayne) — AI Operations Chat, Change Order Studio, Xactimate Estimating & Supplement Engine, and Job Lookup & Document Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

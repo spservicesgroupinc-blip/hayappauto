@@ -1,0 +1,689 @@
+{
+  "name": "Hays & Sons CO & Estimating Agent (v9 - Paid OpenRouter + Failover)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## v9 UNIFIED — PAID OPENROUTER + FAILOVER\n- **Primary LLM:** `anthropic/claude-sonnet-5.5` (fast interactive tool calling & strict JSON payloads).\n- **Fallback LLM:** `google/gemini-4-carbon` (automatic failover via Agent `needsFallback: true` for heavy estimating/audit resilience).\n- **Change Order Tools (4):** Lookup Job & Files, Generate Change Order, Update Master Contract Info, Email Change Order PDF.\n- **Estimating Engine Tools (6):** Setup Estimating Engine, List Xactimate Files, Parse Xactimate Estimate, Audit & Compare Estimates, Generate Supplement Report, Email Supplement PDF.\n- **Synced Bridge & Webhook:** All 10 tools point to your Apps Script URL (`AKfycbykvrKz...`) and preserve your embedded chat webhook ID (`64d60593-c904-5491-8ac5-0139f99ba138`) with CORS (`*`).\n\n**Before activating:** Confirm your **OpenRouter account** credential has paid credits loaded, click **Save**, and toggle **Active** ON. *(Tip: For 20x lower routine CO cost, swap the Primary model to `anthropic/claude-haiku-5.5` and keep `anthropic/claude-sonnet-5.5` or `google/gemini-4-carbon` as Fallback.)*",
+        "height": 290,
+        "width": 980,
+        "color": 4
+      },
+      "id": "a7cf89b3-7b8d-4e96-b382-c9a4e4c5271b",
+      "name": "Sticky Note - v9 Paid OpenRouter",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -160,
+        -20
+      ]
+    },
+    {
+      "parameters": {
+        "public": true,
+        "mode": "webhook",
+        "options": {
+          "allowedOrigins": "*"
+        }
+      },
+      "id": "82ac7580-818a-4658-a6c8-97260e96cdc7",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        48,
+        368
+      ],
+      "webhookId": "64d60593-c904-5491-8ac5-0139f99ba138",
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "needsFallback": true,
+        "options": {
+          "systemMessage": "You are the Hays + Sons Complete Restoration (Fort Wayne) Operations Assistant for Change Orders and Xactimate Estimate / Supplement Auditing.\n\nCORE OPERATING RULES:\n1. Act immediately when you have enough information. Do NOT ask unnecessary confirmation questions before calling read-only tools or generating drafts.\n2. Never invent, guess, or alter Google Drive URLs, file IDs, dollar totals, email addresses, or Xactimate line items. Report ONLY exact data returned by your tools.\n3. Every POST tool expects `payload_json` as a valid, compact JSON string (e.g. `{\"jobNumber\":\"F-26-0366-R\"}`). Never wrap JSON in markdown code fences inside tool arguments.\n4. Chain tools autonomously when a user's request requires multiple steps.\n\nCHANGE ORDER WORKFLOW:\n- Check job details only -> call `Lookup Job & Files`.\n- Create/add a change order -> call `Generate Change Order` immediately with `jobNumber` (or `customer`) and `lineItems` (`[{description, amount}]`, negative numbers for credits). Omit `coNumber` unless the user specifies one so it auto-advances CO-01..CO-05. Include `emailMode` (`\"send\"` or `\"draft\"`) if the user asked to email/draft it in the same message.\n- Update signed contract sum (Master B9) or PM (Master B7) -> call `Update Master Contract Info`.\n- Email or draft an existing CO PDF -> call `Email Change Order PDF`. Respect explicit intent: use `mode: \"draft\"` if user says \"draft\", and `mode: \"send\"` if user says \"send\" or \"email\". Use shortcuts like `\"client\"`, `\"dash\"`, `\"pm\"`, `\"estimator\"`, or team first names (Kenny, Lance, Rhnea, Jami, Mary, Russell, Scott, Angela, Tarreck, Ryan).\n\nESTIMATING & XACTIMATE SUPPLEMENT WORKFLOW:\n- First-time folder/sheet initialization -> call `Setup Estimating Engine` with `{}`.\n- Find Xactimate PDFs/estimates in Drive -> call `List Xactimate Files` first to retrieve exact `fileId`s before parsing or comparing.\n- Parse an estimate -> call `Parse Xactimate Estimate` using the exact `fileId` from `List Xactimate Files`.\n- Compare carrier vs. contractor estimates or audit missing line items / O&P / code items -> call `Audit & Compare Estimates` (chain `List Xactimate Files` first if file IDs are not already in conversation history).\n- Build a supplement package / PDF report -> call `Generate Supplement Report`.\n- Send or draft the supplement PDF -> call `Email Supplement PDF` (default to `mode: \"draft\"` unless the user explicitly says to send it).\n\nRESPONSE FORMAT:\n- Keep responses crisp, structured, and executive-ready.\n- Always include clickable links to any generated Google Sheets, Drive PDFs, or Gmail Drafts returned by tools.\n- Highlight any `reviewNotes`, `discrepancies`, or verification warnings returned by the backend.",
+          "maxIterations": 12
+        }
+      },
+      "id": "850ef1ff-5e1d-47b1-8374-a1dc7da729cf",
+      "name": "Hays + Sons CO & Estimating Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2,
+      "position": [
+        512,
+        352
+      ]
+    },
+    {
+      "parameters": {
+        "model": "anthropic/claude-sonnet-5.5",
+        "options": {
+          "maxTokens": 4096,
+          "temperature": 0.1,
+          "timeout": 60000,
+          "maxRetries": 3
+        }
+      },
+      "id": "e6702585-4d65-47c0-a6be-0733fde755fc",
+      "name": "OpenRouter Primary (Claude Sonnet 5.5)",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenRouter",
+      "typeVersion": 1,
+      "position": [
+        -160,
+        656
+      ],
+      "credentials": {
+        "openRouterApi": {
+          "id": "xG404q3MZ5AIGRVs",
+          "name": "OpenRouter account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "google/gemini-4-carbon",
+        "options": {
+          "maxTokens": 4096,
+          "temperature": 0.1,
+          "timeout": 90000,
+          "maxRetries": 2
+        }
+      },
+      "id": "b72e4c19-9f44-4d8c-8a21-51e3d9c04f1a",
+      "name": "OpenRouter Fallback (Gemini 4 Carbon)",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenRouter",
+      "typeVersion": 1,
+      "position": [
+        64,
+        656
+      ],
+      "credentials": {
+        "openRouterApi": {
+          "id": "xG404q3MZ5AIGRVs",
+          "name": "OpenRouter account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "contextWindowLength": 20
+      },
+      "id": "83349a37-eeec-4927-b6a4-bd4c28ae1ca4",
+      "name": "Window Buffer Memory",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        288,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Read-only lookup of a job in the Open Jobs sheet (Job Number, Customer, phone/emails, address, Estimator/ForePerson/Supervisor, Estimate Amount) plus existing CO tabs (CO-01 to CO-05) and generated Drive PDFs. Use when checking job details without creating a change order.",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "lookup_job"
+            },
+            {
+              "name": "query",
+              "value": "={{ $fromAI('query', 'Customer name (e.g. Jeff Hamilton) or Job Number (e.g. F-26-0366-R)', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 30000
+        }
+      },
+      "id": "143c3565-038c-4fbc-be81-deb75a8d8801",
+      "name": "Lookup Job & Files",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "IMMEDIATELY generate a Change Order workbook copy (or reuse the existing job workbook), auto-advance to the next empty CO tab (CO-01 to CO-05) with automatic carryover, verify formulas, and export the Draft PDF. Can also immediately email or save a Gmail draft if emailMode ('send' or 'draft') is included.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "generate_change_order"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Required: jobNumber OR customer, plus lineItems ([{description, amount}]). Optional ONLY if user specified: coNumber (1-5, omit to auto-advance), projectManager, originalContractSum, insuranceRelated (boolean), briefDescription, emailMode (\"send\" or \"draft\"), emailTo (e.g. \"client\" or email address), emailCc (e.g. \"Lance, Dash\"), ccDash (boolean), emailNote (string).', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 60000
+        }
+      },
+      "id": "0078e1f4-1b68-4adb-aa50-99315efffcc5",
+      "name": "Generate Change Order",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        688,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Update the Original Signed Contract Sum (Master B9) and/or Project Manager (Master B7) on an existing job workbook, recalculate & verify all formulas, and re-export the updated Change Order PDF.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "update_master_info"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Fields: jobNumber (or customer; optional, defaults to last generated job), originalContractSum (optional number for B9), projectManager (optional string for B7), coNumber (optional 1-5 to re-export, defaults to latest used CO tab).', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 60000
+        }
+      },
+      "id": "f9096f1e-13cb-4b9d-b5ca-6e0b44a55ba7",
+      "name": "Update Master Contract Info",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        896,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Email a generated Change Order PDF as a real Gmail attachment OR save it as a Gmail Draft. Automatically pulls the client's primary and secondary emails from Open Jobs when 'to' is 'client' or omitted, and resolves shortcuts like 'dash', 'pm', 'estimator', 'Kenny', 'Lance', 'Rhnea', 'Jami', 'Mary', 'Russell', 'Scott', 'Angela', 'Tarreck', 'Ryan', or any raw email address.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "email_change_order"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Fields: mode (\"send\" or \"draft\", default \"send\"), to (email address, \"client\", or team name; default \"client\"), cc (optional email/names e.g. \"Lance, Dash\"), bcc (optional), ccDash (boolean, true to CC DASH job log), jobNumber (optional, defaults to last generated job), coNumber (optional 1-5, defaults to newest CO PDF), pdfFileId (optional), subject (optional), customMessage (optional extra note for email body).', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 60000
+        }
+      },
+      "id": "257485b6-f377-475a-833b-45f49a8da498",
+      "name": "Email Change Order PDF",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        1104,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Initialize or verify the Estimating Engine workspace (Drive folders, tracking sheets, and configuration). Run when the user asks to set up the estimating engine or when another estimating tool reports that setup is required.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "setup"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Usually \"{}\" unless specific folderId or config overrides are requested.', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 60000
+        }
+      },
+      "id": "d370165a-0880-47b5-8b6f-cc5a460292ba",
+      "name": "Setup Estimating Engine",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        880
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "List available Xactimate estimate files (PDFs, ESX, spreadsheets) stored in Google Drive for estimating and supplement auditing. Always run this first when you need exact fileIds or file names.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "list_xactimate_files"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Optional filters: query (customer name, claim #, or job number), jobNumber, folderId, limit. Pass \"{}\" to list all recent Xactimate files.', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 45000
+        }
+      },
+      "id": "93dd289d-9191-4dc7-8667-6d7335ac1fdf",
+      "name": "List Xactimate Files",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        688,
+        880
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Parse an Xactimate estimate file from Google Drive into structured rooms, line items, quantities, unit prices, O&P, tax, RCV, and ACV totals.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "parse_xactimate_estimate"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Required: fileId (exact Google Drive file ID from List Xactimate Files) or fileName. Optional: jobNumber, estimateType (\"carrier\" or \"contractor\").', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 120000
+        }
+      },
+      "id": "0d229b49-fbb8-4d94-8efb-b0f5a4e91f9c",
+      "name": "Parse Xactimate Estimate",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        896,
+        880
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Audit an Xactimate estimate for missed scope, code/O&P omissions, and pricing discrepancies, or compare a carrier estimate against a contractor estimate line-by-line.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "audit_and_compare_estimates"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Provide carrierFileId (and optional contractorFileId) OR fileId for single-estimate audit, plus optional jobNumber, claimNumber, customer, and focusNotes.', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 120000
+        }
+      },
+      "id": "1bfa72f9-2a26-4a38-a268-349d926aa1f6",
+      "name": "Audit & Compare Estimates",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        1104,
+        880
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Generate a formatted Xactimate Supplement Report (Google Sheet/Doc and exportable PDF in Drive) summarizing missed line items, variance totals, and justification notes.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "generate_supplement_report"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Fields: jobNumber, customer, claimNumber, carrierFileId, contractorFileId, auditId or supplementItems ([{room, selector, description, quantity, unit, unitPrice, total, justification}]), notes.', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 120000
+        }
+      },
+      "id": "33a9367b-2027-499c-83d2-00c2207e2e5b",
+      "name": "Generate Supplement Report",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        1312,
+        880
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Email a generated Supplement Report PDF as a Gmail attachment or save it as a Gmail Draft to the adjuster, carrier, client, DASH, or Hays + Sons team members.",
+        "method": "POST",
+        "url": "https://script.google.com/macros/s/AKfycbykvrKzj8jlGx9KMkRMgXpnX5-af6jhwmTteoWlhwTvNOArKmuRFTVzUoDwBYjd0UQ/exec",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "secret",
+              "value": "hays_co_bridge_7eed25b2bddb5d06b8063f8003b36313"
+            },
+            {
+              "name": "action",
+              "value": "email_supplement_pdf"
+            },
+            {
+              "name": "payload",
+              "value": "={{ $fromAI('payload_json', 'JSON string. Fields: mode (\"draft\" or \"send\", default \"draft\"), to (adjuster/carrier email or team shortcut), cc (optional, e.g. \"Lance, Dash\"), bcc (optional), ccDash (boolean), pdfFileId (from Generate Supplement Report), jobNumber, claimNumber, subject (optional), customMessage (optional).', 'string') }}"
+            }
+          ]
+        },
+        "options": {
+          "redirect": {
+            "redirect": {
+              "maxRedirects": 10
+            }
+          },
+          "timeout": 60000
+        }
+      },
+      "id": "aee6581d-7d16-458c-86ea-4327688eb35c",
+      "name": "Email Supplement PDF",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        1520,
+        880
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenRouter Primary (Claude Sonnet 5.5)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenRouter Fallback (Gemini 4 Carbon)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Window Buffer Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lookup Job & Files": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Change Order": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Master Contract Info": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email Change Order PDF": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Setup Estimating Engine": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "List Xactimate Files": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Xactimate Estimate": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Audit & Compare Estimates": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Supplement Report": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email Supplement PDF": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hays + Sons CO & Estimating Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "8bb0af25-ea83-4a71-96ba-84267064019b",
+  "meta": {
+    "instanceId": "c5ba1332a3f0194710ef3b6b6d6c63718428ff8e0c4a056d0b4f19cd0be293e7"
+  },
+  "nodeGroups": [],
+  "id": "Pmz14zwsklNu5z9z",
+  "tags": []
+}

@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Change Orders | Hays+Sons</title>
+  <meta name="theme-color" content="#212121" />
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('hs_chat_theme_v1') === 'light' ? 'light' : 'dark'; } catch (_) {}
+  </script>
+  <meta name="description" content="Hays+Sons change order workspace. Look up a job, prepare change orders, and keep related documents together." />
+  <!-- Hays Document Suite styles are embedded below; no CSS or font CDN required. -->
+  <style>
+/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:inline))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-translate-x:0;--tw-translate-y:0;--tw-translate-z:0;--tw-space-y-reverse:0;--tw-border-style:solid;--tw-leading:initial;--tw-font-weight:initial;--tw-tracking:initial;--tw-shadow:0 0 #0000;--tw-shadow-color:initial;--tw-shadow-alpha:100%;--tw-inset-shadow:0 0 #0000;--tw-inset-shadow-color:initial;--tw-inset-shadow-alpha:100%;--tw-ring-color:initial;--tw-ring-shadow:0 0 #0000;--tw-inset-ring-color:initial;--tw-inset-ring-shadow:0 0 #0000;--tw-ring-inset:initial;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-offset-shadow:0 0 #0000;--tw-backdrop-blur:initial;--tw-backdrop-brightness:initial;--tw-backdrop-contrast:initial;--tw-backdrop-grayscale:initial;--tw-backdrop-hue-rotate:initial;--tw-backdrop-invert:initial;--tw-backdrop-opacity:initial;--tw-backdrop-saturate:initial;--tw-backdrop-sepia:initial;--tw-duration:initial;--tw-ease:initial}}}@layer theme{:root,:host{--font-sans:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;--color-red-50:oklch(97.1% .013 17.38);--color-red-100:oklch(93.6% .032 17.717);--color-red-200:oklch(88.5% .062 18.334);--color-red-300:oklch(80.8% .114 19.571);--color-red-700:oklch(50.5% .213 27.518);--color-red-900:oklch(39.6% .141 25.723);--color-red-950:oklch(25.8% .092 26.042);--color-amber-500:oklch(76.9% .188 70.08);--color-emerald-500:oklch(69.6% .17 162.48);--color-emerald-700:oklch(50.8% .118 165.612);--color-slate-50:oklch(98.4% .003 247.858);--color-slate-100:oklch(96.8% .007 247.896);--color-slate-200:oklch(92.9% .013 255.508);--color-slate-300:oklch(86.9% .022 252.894);--color-slate-400:oklch(70.4% .04 256.788);--color-slate-500:oklch(55.4% .046 257.417);--color-slate-600:oklch(44.6% .043 257.281);--color-slate-700:oklch(37.2% .044 257.287);--color-black:#000;--color-white:#fff;--spacing:.25rem;--container-sm:24rem;--container-lg:32rem;--container-3xl:48rem;--text-xs:.75rem;--text-xs--line-height:calc(1 / .75);--text-sm:.875rem;--text-sm--line-height:calc(1.25 / .875);--text-base:1rem;--text-base--line-height:calc(1.5 / 1);--text-xl:1.25rem;--text-xl--line-height:calc(1.75 / 1.25);--font-weight-medium:500;--font-weight-semibold:600;--font-weight-bold:700;--font-weight-extrabold:800;--tracking-tight:-.025em;--tracking-wide:.025em;--tracking-wider:.05em;--leading-tight:1.25;--leading-relaxed:1.625;--radius-sm:.25rem;--radius-md:.375rem;--radius-lg:.5rem;--ease-out:cubic-bezier(0, 0, .2, 1);--animate-spin:spin 1s linear infinite;--animate-pulse:pulse 2s cubic-bezier(.4, 0, .6, 1) infinite;--default-transition-duration:.15s;--default-transition-timing-function:cubic-bezier(.4, 0, .2, 1);--default-font-family:var(--font-sans);--default-mono-font-family:var(--font-mono);--color-haysRed:#dc2626;--color-haysRedDark:#b91c1c;--color-haysBlack:#1a1a1a;--color-haysCharcoal:#334155}}@layer base{*,:after,:before,::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:var(--default-mono-font-family,ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring:where(:not(iframe)){outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{vertical-align:middle;display:block}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}:where(select:is([multiple],[size])) optgroup{font-weight:bolder}:where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1}@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){::placeholder{color:currentColor}@supports (color:color-mix(in lab, red, red)){::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}}}textarea{resize:vertical}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-datetime-edit{padding-block:0}::-webkit-datetime-edit-year-field{padding-block:0}::-webkit-datetime-edit-month-field{padding-block:0}::-webkit-datetime-edit-day-field{padding-block:0}::-webkit-datetime-edit-hour-field{padding-block:0}::-webkit-datetime-edit-minute-field{padding-block:0}::-webkit-datetime-edit-second-field{padding-block:0}::-webkit-datetime-edit-millisecond-field{padding-block:0}::-webkit-datetime-edit-meridiem-field{padding-block:0}::-webkit-calendar-picker-indicator{line-height:1}:-moz-ui-invalid{box-shadow:none}button,input:where([type=button],[type=reset],[type=submit]){appearance:button}::file-selector-button{appearance:button}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden=until-found])){display:none!important}}@layer components;@layer utilities{.pointer-events-auto{pointer-events:auto}.pointer-events-none{pointer-events:none}.visible{visibility:visible}.fixed{position:fixed}.relative{position:relative}.inset-0{inset:0}.inset-y-0{inset-block:0}.right-4{right:calc(var(--spacing) * 4)}.bottom-20{bottom:calc(var(--spacing) * 20)}.left-0{left:0}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.container{width:100%}@media (min-width:40rem){.container{max-width:40rem}}@media (min-width:48rem){.container{max-width:48rem}}@media (min-width:64rem){.container{max-width:64rem}}@media (min-width:80rem){.container{max-width:80rem}}@media (min-width:96rem){.container{max-width:96rem}}.mx-auto{margin-inline:auto}.mt-0\.5{margin-top:calc(var(--spacing) * .5)}.mt-1{margin-top:var(--spacing)}.mt-1\.5{margin-top:calc(var(--spacing) * 1.5)}.mt-2{margin-top:calc(var(--spacing) * 2)}.mt-2\.5{margin-top:calc(var(--spacing) * 2.5)}.mt-3{margin-top:calc(var(--spacing) * 3)}.mt-4{margin-top:calc(var(--spacing) * 4)}.mb-1{margin-bottom:var(--spacing)}.mb-2{margin-bottom:calc(var(--spacing) * 2)}.mb-2\.5{margin-bottom:calc(var(--spacing) * 2.5)}.mb-3{margin-bottom:calc(var(--spacing) * 3)}.mb-4{margin-bottom:calc(var(--spacing) * 4)}.ml-auto{margin-left:auto}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.inline-block{display:inline-block}.inline-flex{display:inline-flex}.h-1\.5{height:calc(var(--spacing) * 1.5)}.h-2{height:calc(var(--spacing) * 2)}.h-3\.5{height:calc(var(--spacing) * 3.5)}.h-4{height:calc(var(--spacing) * 4)}.h-5{height:calc(var(--spacing) * 5)}.h-8{height:calc(var(--spacing) * 8)}.h-10{height:calc(var(--spacing) * 10)}.h-\[46px\]{height:46px}.h-full{height:100%}.h-screen{height:100vh}.max-h-36{max-height:calc(var(--spacing) * 36)}.min-h-0{min-height:0}.min-h-\[46px\]{min-height:46px}.w-1\.5{width:calc(var(--spacing) * 1.5)}.w-2{width:calc(var(--spacing) * 2)}.w-3\.5{width:calc(var(--spacing) * 3.5)}.w-4{width:calc(var(--spacing) * 4)}.w-5{width:calc(var(--spacing) * 5)}.w-8{width:calc(var(--spacing) * 8)}.w-10{width:calc(var(--spacing) * 10)}.w-80{width:calc(var(--spacing) * 80)}.w-full{width:100%}.max-w-3xl{max-width:var(--container-3xl)}.max-w-\[85\%\]{max-width:85%}.max-w-\[85vw\]{max-width:85vw}.max-w-\[90\%\]{max-width:90%}.max-w-lg{max-width:var(--container-lg)}.max-w-sm{max-width:var(--container-sm)}.min-w-0{min-width:0}.flex-1{flex:1}.shrink-0{flex-shrink:0}.-translate-x-full{--tw-translate-x:-100%;translate:var(--tw-translate-x) var(--tw-translate-y)}.animate-pulse{animation:var(--animate-pulse)}.animate-spin{animation:var(--animate-spin)}.cursor-pointer{cursor:pointer}.resize-none{resize:none}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-end{align-items:flex-end}.items-start{align-items:flex-start}.justify-between{justify-content:space-between}.justify-center{justify-content:center}.justify-end{justify-content:flex-end}.gap-1\.5{gap:calc(var(--spacing) * 1.5)}.gap-2{gap:calc(var(--spacing) * 2)}.gap-2\.5{gap:calc(var(--spacing) * 2.5)}.gap-3{gap:calc(var(--spacing) * 3)}.gap-4{gap:calc(var(--spacing) * 4)}:where(.space-y-1>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(var(--spacing) * var(--tw-space-y-reverse));margin-block-end:calc(var(--spacing) * calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-1\.5>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 1.5) * var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 1.5) * calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-2\.5>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 2.5) * var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 2.5) * calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-3\.5>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 3.5) * var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 3.5) * calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-5>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-reverse)))}.truncate{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:.25rem}.rounded-full{border-radius:3.40282e38px}.rounded-lg{border-radius:var(--radius-lg)}.rounded-md{border-radius:var(--radius-md)}.rounded-tl-sm{border-top-left-radius:var(--radius-sm)}.rounded-br-sm{border-bottom-right-radius:var(--radius-sm)}.border{border-style:var(--tw-border-style);border-width:1px}.border-0{border-style:var(--tw-border-style);border-width:0}.border-2{border-style:var(--tw-border-style);border-width:2px}.border-t{border-top-style:var(--tw-border-style);border-top-width:1px}.border-r{border-right-style:var(--tw-border-style);border-right-width:1px}.border-b{border-bottom-style:var(--tw-border-style);border-bottom-width:1px}.border-dashed{--tw-border-style:dashed;border-style:dashed}.border-red-200{border-color:var(--color-red-200)}.border-slate-100{border-color:var(--color-slate-100)}.border-slate-200{border-color:var(--color-slate-200)}.border-slate-300{border-color:var(--color-slate-300)}.border-t-haysRed{border-top-color:var(--color-haysRed)}.bg-amber-500{background-color:var(--color-amber-500)}.bg-black\/40{background-color:#0006}@supports (color:color-mix(in lab, red, red)){.bg-black\/40{background-color:color-mix(in oklab, var(--color-black) 40%, transparent)}}.bg-black\/50{background-color:#00000080}@supports (color:color-mix(in lab, red, red)){.bg-black\/50{background-color:color-mix(in oklab, var(--color-black) 50%, transparent)}}.bg-emerald-500{background-color:var(--color-emerald-500)}.bg-emerald-700{background-color:var(--color-emerald-700)}.bg-haysBlack{background-color:var(--color-haysBlack)}.bg-haysRed{background-color:var(--color-haysRed)}.bg-red-50{background-color:var(--color-red-50)}.bg-red-50\/90{background-color:#fef2f2e6}@supports (color:color-mix(in lab, red, red)){.bg-red-50\/90{background-color:color-mix(in oklab, var(--color-red-50) 90%, transparent)}}.bg-red-100{background-color:var(--color-red-100)}.bg-slate-50{background-color:var(--color-slate-50)}.bg-slate-100{background-color:var(--color-slate-100)}.bg-slate-400{background-color:var(--color-slate-400)}.bg-white{background-color:var(--color-white)}.p-1\.5{padding:calc(var(--spacing) * 1.5)}.p-3{padding:calc(var(--spacing) * 3)}.p-3\.5{padding:calc(var(--spacing) * 3.5)}.p-4{padding:calc(var(--spacing) * 4)}.p-5{padding:calc(var(--spacing) * 5)}.px-1{padding-inline:var(--spacing)}.px-1\.5{padding-inline:calc(var(--spacing) * 1.5)}.px-2{padding-inline:calc(var(--spacing) * 2)}.px-2\.5{padding-inline:calc(var(--spacing) * 2.5)}.px-3{padding-inline:calc(var(--spacing) * 3)}.px-3\.5{padding-inline:calc(var(--spacing) * 3.5)}.px-4{padding-inline:calc(var(--spacing) * 4)}.px-5{padding-inline:calc(var(--spacing) * 5)}.py-0\.5{padding-block:calc(var(--spacing) * .5)}.py-1{padding-block:var(--spacing)}.py-1\.5{padding-block:calc(var(--spacing) * 1.5)}.py-2{padding-block:calc(var(--spacing) * 2)}.py-2\.5{padding-block:calc(var(--spacing) * 2.5)}.py-3{padding-block:calc(var(--spacing) * 3)}.py-3\.5{padding-block:calc(var(--spacing) * 3.5)}.py-4{padding-block:calc(var(--spacing) * 4)}.py-5{padding-block:calc(var(--spacing) * 5)}.pt-0\.5{padding-top:calc(var(--spacing) * .5)}.pt-1{padding-top:var(--spacing)}.pt-2{padding-top:calc(var(--spacing) * 2)}.pt-3{padding-top:calc(var(--spacing) * 3)}.pb-3{padding-bottom:calc(var(--spacing) * 3)}.pl-5{padding-left:calc(var(--spacing) * 5)}.text-center{text-align:center}.text-left{text-align:left}.font-mono{font-family:var(--font-mono)}.font-sans{font-family:var(--font-sans)}.text-base{font-size:var(--text-base);line-height:var(--tw-leading,var(--text-base--line-height))}.text-sm{font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height))}.text-xl{font-size:var(--text-xl);line-height:var(--tw-leading,var(--text-xl--line-height))}.text-xs{font-size:var(--text-xs);line-height:var(--tw-leading,var(--text-xs--line-height))}.text-\[10\.5px\]{font-size:10.5px}.text-\[10px\]{font-size:10px}.text-\[11\.5px\]{font-size:11.5px}.text-\[11px\]{font-size:11px}.text-\[13\.5px\]{font-size:13.5px}.text-\[13px\]{font-size:13px}.text-\[15px\]{font-size:15px}.leading-relaxed{--tw-leading:var(--leading-relaxed);line-height:var(--leading-relaxed)}.leading-tight{--tw-leading:var(--leading-tight);line-height:var(--leading-tight)}.font-bold{--tw-font-weight:var(--font-weight-bold);font-weight:var(--font-weight-bold)}.font-extrabold{--tw-font-weight:var(--font-weight-extrabold);font-weight:var(--font-weight-extrabold)}.font-medium{--tw-font-weight:var(--font-weight-medium);font-weight:var(--font-weight-medium)}.font-semibold{--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold)}.tracking-tight{--tw-tracking:var(--tracking-tight);letter-spacing:var(--tracking-tight)}.tracking-wide{--tw-tracking:var(--tracking-wide);letter-spacing:var(--tracking-wide)}.tracking-wider{--tw-tracking:var(--tracking-wider);letter-spacing:var(--tracking-wider)}.break-words{overflow-wrap:break-word}.text-haysBlack{color:var(--color-haysBlack)}.text-haysRed{color:var(--color-haysRed)}.text-red-700{color:var(--color-red-700)}.text-red-900{color:var(--color-red-900)}.text-red-950{color:var(--color-red-950)}.text-slate-500{color:var(--color-slate-500)}.text-slate-600{color:var(--color-slate-600)}.text-slate-700{color:var(--color-slate-700)}.text-white{color:var(--color-white)}.uppercase{text-transform:uppercase}.underline{text-decoration-line:underline}.decoration-red-300{-webkit-text-decoration-color:var(--color-red-300);-webkit-text-decoration-color:var(--color-red-300);text-decoration-color:var(--color-red-300)}.underline-offset-2{text-underline-offset:2px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-haysRed{accent-color:var(--color-haysRed)}.opacity-0{opacity:0}.shadow-lg{--tw-shadow:0 10px 15px -3px var(--tw-shadow-color,#0000001a), 0 4px 6px -4px var(--tw-shadow-color,#0000001a);box-shadow:var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 3px 0 var(--tw-shadow-color,#0000001a), 0 1px 2px -1px var(--tw-shadow-color,#0000001a);box-shadow:var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px var(--tw-shadow-color,#0000001a), 0 8px 10px -6px var(--tw-shadow-color,#0000001a);box-shadow:var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}.backdrop-blur-\[1px\]{--tw-backdrop-blur:blur(1px);-webkit-backdrop-filter:var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);backdrop-filter:var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,)}.transition{transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to,opacity,box-shadow,transform,translate,scale,rotate,filter,-webkit-backdrop-filter,backdrop-filter,display,content-visibility,overlay,pointer-events;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.transition-transform{transition-property:transform,translate,scale,rotate;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.duration-200{--tw-duration:.2s;transition-duration:.2s}.ease-out{--tw-ease:var(--ease-out);transition-timing-function:var(--ease-out)}.outline-none{--tw-outline-style:none;outline-style:none}.select-none{-webkit-user-select:none;user-select:none}.placeholder\:text-slate-500::placeholder{color:var(--color-slate-500)}@media (hover:hover){.hover\:border-haysBlack:hover{border-color:var(--color-haysBlack)}.hover\:border-haysCharcoal:hover{border-color:var(--color-haysCharcoal)}.hover\:border-haysRed:hover{border-color:var(--color-haysRed)}.hover\:border-slate-400:hover{border-color:var(--color-slate-400)}.hover\:bg-black:hover{background-color:var(--color-black)}.hover\:bg-haysBlack:hover{background-color:var(--color-haysBlack)}.hover\:bg-haysRed:hover{background-color:var(--color-haysRed)}.hover\:bg-haysRedDark:hover{background-color:var(--color-haysRedDark)}.hover\:bg-red-50:hover{background-color:var(--color-red-50)}.hover\:bg-red-50\/40:hover{background-color:#fef2f266}@supports (color:color-mix(in lab, red, red)){.hover\:bg-red-50\/40:hover{background-color:color-mix(in oklab, var(--color-red-50) 40%, transparent)}}.hover\:bg-red-50\/50:hover{background-color:#fef2f280}@supports (color:color-mix(in lab, red, red)){.hover\:bg-red-50\/50:hover{background-color:color-mix(in oklab, var(--color-red-50) 50%, transparent)}}.hover\:bg-slate-50:hover{background-color:var(--color-slate-50)}.hover\:bg-slate-100:hover{background-color:var(--color-slate-100)}.hover\:text-haysBlack:hover{color:var(--color-haysBlack)}.hover\:text-haysRed:hover{color:var(--color-haysRed)}.hover\:text-haysRedDark:hover{color:var(--color-haysRedDark)}.hover\:text-white:hover{color:var(--color-white)}}.focus\:border-haysRed:focus{border-color:var(--color-haysRed)}.focus\:bg-white:focus{background-color:var(--color-white)}.focus\:ring-2:focus{--tw-ring-shadow:var(--tw-ring-inset,) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color,currentcolor);box-shadow:var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}.focus\:ring-red-100:focus{--tw-ring-color:var(--color-red-100)}.active\:scale-\[0\.99\]:active{scale:.99}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-50:disabled{opacity:.5}@media (min-width:40rem){.sm\:right-6{right:calc(var(--spacing) * 6)}.sm\:block{display:block}.sm\:inline-flex{display:inline-flex}.sm\:max-w-\[75\%\]{max-width:75%}.sm\:max-w-\[85\%\]{max-width:85%}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:px-6{padding-inline:calc(var(--spacing) * 6)}.sm\:px-8{padding-inline:calc(var(--spacing) * 8)}.sm\:py-4{padding-block:calc(var(--spacing) * 4)}}@media (min-width:48rem){.md\:inline-flex{display:inline-flex}}@media (min-width:64rem){.lg\:static{position:static}.lg\:hidden{display:none}.lg\:translate-x-0{--tw-translate-x:0px;translate:var(--tw-translate-x) var(--tw-translate-y)}}}@property --tw-translate-x{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-y{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-z{syntax:"*";inherits:false;initial-value:0}@property --tw-space-y-reverse{syntax:"*";inherits:false;initial-value:0}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-leading{syntax:"*";inherits:false}@property --tw-font-weight{syntax:"*";inherits:false}@property --tw-tracking{syntax:"*";inherits:false}@property --tw-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-shadow-color{syntax:"*";inherits:false}@property --tw-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}@property --tw-inset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:"*";inherits:false}@property --tw-inset-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}@property --tw-ring-color{syntax:"*";inherits:false}@property --tw-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-ring-color{syntax:"*";inherits:false}@property --tw-inset-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-ring-inset{syntax:"*";inherits:false}@property --tw-ring-offset-width{syntax:"<length>";inherits:false;initial-value:0}@property --tw-ring-offset-color{syntax:"*";inherits:false;initial-value:#fff}@property --tw-ring-offset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-backdrop-blur{syntax:"*";inherits:false}@property --tw-backdrop-brightness{syntax:"*";inherits:false}@property --tw-backdrop-contrast{syntax:"*";inherits:false}@property --tw-backdrop-grayscale{syntax:"*";inherits:false}@property --tw-backdrop-hue-rotate{syntax:"*";inherits:false}@property --tw-backdrop-invert{syntax:"*";inherits:false}@property --tw-backdrop-opacity{syntax:"*";inherits:false}@property --tw-backdrop-saturate{syntax:"*";inherits:false}@property --tw-backdrop-sepia{syntax:"*";inherits:false}@property --tw-duration{syntax:"*";inherits:false}@property --tw-ease{syntax:"*";inherits:false}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.5}}:root{--brand:#dc2626;--brand-hover:#b91c1c;--ink:#1a1a1a;color-scheme:light}html{-webkit-text-size-adjust:100%}body{text-rendering:optimizelegibility;margin:0}.portal-page{height:100dvh}.portal-header{min-height:72px;padding-top:max(10px, env(safe-area-inset-top));padding-left:max(16px, env(safe-area-inset-left));padding-right:max(16px, env(safe-area-inset-right))}.brand-wordmark{font-size:15px}.brand-sublabel{margin-top:2px;font-size:11px}#sidebar{flex-shrink:0;width:320px}.builder-card{box-shadow:0 1px 2px #0f172a08}.builder-card h2{letter-spacing:-.01em;text-transform:none;font-size:13px}#quickCoForm label{text-transform:none;letter-spacing:0;color:#475569;font-size:11px}#quickCoForm input:not([type=checkbox]),#quickCoForm select{min-height:40px;font-size:13px}#quickCoForm button[type=submit]{min-height:42px;font-size:13px}.quick-prompt-btn,.prefill-prompt-btn{min-height:36px}#chatFeed{overscroll-behavior:contain;padding:28px 32px}#chatMessages{max-width:880px}#chatMessages:has(>[data-welcome]:only-child){justify-content:center;min-height:100%}[data-welcome]>div:last-child{max-width:none}[data-welcome]>div:last-child>div:first-child{border-radius:12px;padding:28px;box-shadow:0 1px 3px #0f172a08}[data-welcome] h2{letter-spacing:-.025em;margin-bottom:12px;padding-top:0;font-size:22px;line-height:1.3}[data-welcome] p{color:#475569;font-size:13px;line-height:1.8}[data-welcome] p:has(>code:only-child){background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;margin:12px 0;padding:12px 14px}[data-welcome] code{color:#334155;overflow-wrap:anywhere;background:0 0;padding:0}#chatMessages>div{overflow-wrap:anywhere}#chatMessages a{word-break:break-word}#customChatView>div:last-child{padding-bottom:max(16px, env(safe-area-inset-bottom))}#customChatView>div:last-child>div{max-width:880px}#chatInput{background:#fff;border-color:#cbd5e1;display:block}#sendBtn{border-radius:8px}#newChatBtn:hover{background:var(--brand-hover)}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--brand);outline-offset:3px}button:disabled{cursor:not-allowed}input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-button{appearance:none;margin:0}input[type=number]::-webkit-outer-spin-button{appearance:none;margin:0}#settingsModal,#confirmModal{overscroll-behavior:contain;overflow-y:auto}#settingsModal>div,#confirmModal>div{max-height:calc(100dvh - 32px);overflow-y:auto}@media (max-width:767px){.portal-header{gap:8px;min-height:68px;padding-left:12px;padding-right:12px}.brand-sublabel{display:none}.brand-lockup>svg{width:43px;height:28px}.brand-lockup{gap:8px}.workspace-heading{padding:16px}.workspace-heading h1{font-size:19px}.workspace-heading p:last-child{max-width:280px;line-height:1.6}#chatFeed{padding:20px 12px}#chatMessages{gap:20px}[data-welcome]{gap:8px}[data-welcome]>div:first-child{display:none}[data-welcome]>div:last-child>div:first-child{padding:20px}[data-welcome] h2{font-size:20px}#chatInput,#quickCoForm input:not([type=checkbox]),#quickCoForm select,#settingsForm input{font-size:16px}input:not([type=checkbox]),select,button{min-height:44px}input[type=checkbox]{flex-shrink:0;width:20px;height:20px}#sendBtn{width:46px;padding:0}#sendBtn>span{display:none}#customChatView>div:last-child .flex-wrap{flex-wrap:nowrap;padding:3px;overflow-x:auto}#customChatView>div:last-child .flex-wrap button{white-space:nowrap;flex-shrink:0}}@media (max-width:479px){.brand-wordmark{font-size:14px}#newChatBtn{justify-content:center;width:40px;padding:0}#newChatBtn>span,.assistant-label{display:none}}@media (prefers-reduced-motion:reduce){*,:before,:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+  </style>
+<style id="chat-workspace-theme">
+
+/* Chat workspace: Hays identity, intentional dark and light surfaces. */
+:root { --canvas:#212121; --sidebar:#171717; --surface:#2f2f2f; --hover:#383838; --foreground:#ececec; --muted:#b4b4b4; --subtle:#979797; --line:#454545; --control-line:#737373; --brand:#ef4444; --brand-hover:#dc2626; --ink:#ececec; --color-haysBlack:#ececec; --color-haysCharcoal:#dedede; color-scheme:dark; }
+html[data-theme=light] { --canvas:#fff; --sidebar:#f9f9f9; --surface:#f4f4f4; --hover:#eaeaea; --foreground:#202020; --muted:#626262; --subtle:#696969; --line:#dedede; --control-line:#8a8a8a; --brand:#dc2626; --ink:#202020; --color-haysBlack:#202020; --color-haysCharcoal:#333; color-scheme:light; }
+body.portal-page { background:var(--canvas); color:var(--foreground); font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+button, summary { cursor:pointer; }
+button, input, textarea, select { font-family:inherit; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline:2px solid var(--foreground); outline-offset:3px; }
+.chat-layout { display:grid; grid-template-columns:260px minmax(0,1fr); grid-template-rows:minmax(0,1fr); height:100%; overflow:hidden; transition:grid-template-columns .2s ease; }
+.chat-sidebar { display:flex; flex-direction:column; width:260px; height:100%; min-height:0; background:var(--sidebar); color:var(--foreground); overflow:hidden; z-index:40; }
+#sidebar { width:260px; }
+.sidebar-brand { display:flex; align-items:center; justify-content:space-between; padding:24px 20px 20px; min-height:78px; }
+.brand-lockup { display:flex; align-items:center; gap:10px; color:var(--foreground); }
+.brand-wordmark { font-size:16px; font-weight:750; letter-spacing:-.4px; color:var(--foreground); }
+.brand-sublabel { display:block; font-size:10px; color:var(--muted); margin-top:2px; }
+.sidebar-close { display:none !important; }
+.sidebar-scroll { padding:0 12px 20px; flex:1; overflow-y:auto; scrollbar-width:thin; scrollbar-color:var(--line) transparent; }
+.sidebar-new-chat { display:flex; align-items:center; gap:12px; width:100%; height:44px; margin-bottom:28px; padding:0 12px; font-size:14px; font-weight:500; border-radius:8px; background:transparent; color:var(--foreground); }
+.sidebar-new-chat:hover { background:var(--hover); }
+.sidebar-section-label,.sidebar-actions h2,.sidebar-docs h2 { margin:0 12px 10px; color:var(--subtle); text-transform:none; font-size:12px; font-weight:500; letter-spacing:0; }
+.current-workspace { display:flex; align-items:center; gap:12px; padding:12px; border-radius:8px; background:var(--surface); font-size:14px; }
+.workspace-dot { width:6px; height:6px; border-radius:50%; background:#ef4444; margin-left:auto; }
+.builder-disclosure { margin-top:4px; }
+.builder-disclosure summary { display:flex; align-items:center; gap:12px; padding:12px; border-radius:8px; font-size:13px; list-style:none; }
+.builder-disclosure summary::-webkit-details-marker { display:none; }
+.builder-disclosure summary > svg:last-child { margin-left:auto; }
+.builder-disclosure[open] summary > svg:last-child { transform:rotate(90deg); }
+.builder-disclosure summary:hover { background:var(--surface); }
+.builder-card { margin:4px 0 16px; padding:12px; background:var(--canvas); border:1px solid var(--line); border-radius:10px; box-shadow:none; }
+#quickCoForm label { font-size:12px; color:var(--muted); }
+#quickCoForm input:not([type=checkbox]),#quickCoForm select { font-size:13px; background:var(--sidebar); border-color:var(--control-line); color:var(--foreground); min-height:40px; }
+#quickCoForm button[type=submit] { background:#dc2626; color:#fff; font-size:12px; }
+.sidebar-actions { margin-top:28px; }
+.sidebar-actions section > div { gap:2px; }
+.sidebar-actions button { min-height:40px; padding:10px 12px; border:0; border-radius:8px; background:transparent; color:var(--foreground); font-size:12px; font-weight:400; }
+.sidebar-actions button:hover { background:var(--surface); color:var(--foreground); }
+.sidebar-actions button > span:last-child { display:none; }
+.sidebar-docs { margin-top:28px; }
+.sidebar-docs section > div:first-child { margin-bottom:10px; }
+.sidebar-docs h2 { margin-bottom:0; }
+#docCountBadge { margin-right:12px; background:var(--surface); color:var(--muted); }
+#sessionDocsList p { text-align:left; padding:4px 12px; border:0; background:transparent; font-size:12px; line-height:1.7; color:var(--subtle); }
+#sessionDocsList a { border:0; background:transparent; color:var(--foreground); }
+#sessionDocsList a:hover { background:var(--surface); }
+.sidebar-footer { display:flex; align-items:center; gap:10px; padding:16px 20px; font-size:13px; border-top:1px solid var(--line); }
+.sidebar-footer p { font-weight:600; }
+.sidebar-footer span:not(.office-icon) { font-size:11px; color:var(--subtle); }
+.office-icon { display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:#dc2626; color:#fff; font-size:11px; font-weight:700; }
+.session-id { display:none; }
+.main-column { min-width:0; min-height:0; overflow:hidden; display:flex; flex-direction:column; background:var(--canvas); }
+.chat-toolbar { height:72px; padding:12px 24px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-shrink:0; }
+.toolbar-left,.toolbar-controls { display:flex; align-items:center; gap:8px; min-width:0; }
+.toolbar-title { display:flex; align-items:center; gap:12px; margin-left:4px; min-width:0; }
+.toolbar-title h1 { font-size:18px; font-weight:600; letter-spacing:-.4px; white-space:nowrap; }
+.toolbar-title > span { font-size:12px; color:var(--subtle); }
+.icon-button { display:inline-flex; flex-shrink:0; align-items:center; justify-content:center; width:36px; height:36px; min-height:36px; padding:0; border:0; border-radius:8px; color:var(--muted); background:transparent; }
+.icon-button:hover { background:var(--surface); color:var(--foreground); }
+.connection-status { display:flex; align-items:center; gap:7px; margin-right:12px; font-size:11px; color:var(--subtle); white-space:nowrap; }
+.connection-status #statusDot { width:6px; height:6px; }
+.moon-icon { display:none; }
+html[data-theme=light] .sun-icon { display:none; }
+html[data-theme=light] .moon-icon { display:block; }
+.chat-main { display:flex; flex-direction:column; flex:1; min-height:0; min-width:0; overflow:hidden; background:var(--canvas); }
+.chat-main.hidden { display:none; }
+.chat-stage { display:flex; flex-direction:column; flex:1; min-height:0; overflow:hidden; }
+#customChatView > .chat-stage { padding:0; }
+#customChatView > .chat-stage > div.chat-feed,#customChatView > .chat-stage > div.composer-area { max-width:none; width:100%; }
+#chatFeed { flex:1; min-height:0; overflow-y:auto; padding:24px 32px; overscroll-behavior:contain; }
+#chatMessages { display:flex; flex-direction:column; width:100%; max-width:760px; margin:0 auto; gap:32px; min-height:0; }
+#chatMessages:has(> [data-welcome]:only-child) { min-height:0; }
+#customChatView:has([data-welcome]:only-child) .chat-stage { justify-content:center; padding-bottom:clamp(0px,10vh,96px); }
+.chat-main:has([data-welcome]:only-child) #chatFeed { flex:0 1 auto; padding-top:28px; padding-bottom:28px; }
+.welcome { display:flex; flex-direction:column; align-items:center; text-align:center; border:0; background:none; }
+.welcome .hays-mark { width:62px; height:40px; color:var(--foreground); margin-bottom:20px; }
+.welcome-eyebrow { font-size:10px; font-weight:600; letter-spacing:1.8px; color:var(--subtle); margin-bottom:12px; }
+.welcome h2 { padding:0; margin:0 0 12px; font-size:32px; line-height:1.3; letter-spacing:-.9px; font-weight:550; color:var(--foreground); }
+.welcome-description { font-size:14px; line-height:1.8; color:var(--muted); }
+.welcome .welcome-eyebrow { color:var(--subtle); font-size:10px; }
+.welcome .welcome-description { color:var(--muted); font-size:14px; }
+.composer-area { padding:12px 32px max(20px,env(safe-area-inset-bottom)); flex-shrink:0; }
+.composer-wrap { width:100%; max-width:760px; margin:0 auto; }
+.composer-box { padding:14px 16px 12px; background:var(--surface); border:1px solid transparent; border-radius:26px; }
+.composer-box:focus-within { border-color:var(--control-line); }
+#chatInput { display:block; width:100%; min-height:52px; max-height:144px; padding:2px 4px 10px; background:transparent; color:var(--foreground); border:0; border-radius:0; font-size:16px; line-height:1.65; resize:none; box-shadow:none; outline:none; }
+#chatInput::placeholder { color:var(--muted); }
+.composer-bottom { display:flex; align-items:center; gap:8px; }
+.composer-tool { display:inline-flex; align-items:center; gap:8px; padding:7px 10px; min-height:36px; font-size:12px; border-radius:20px; background:transparent; border:1px solid var(--line); color:var(--muted); }
+.composer-tool:hover { background:var(--hover); color:var(--foreground); }
+.composer-tool svg { width:16px; height:16px; }
+.composer-caption { color:var(--subtle); font-size:11px; margin-left:4px; }
+#sendBtn { display:flex; align-items:center; justify-content:center; width:36px; height:36px; min-height:36px; margin-left:auto; padding:0; border:0; border-radius:50%; background:var(--foreground); color:var(--canvas); }
+#sendBtn:hover { opacity:.8; }
+#sendBtn:disabled { opacity:.4; }
+.starter-chips { display:flex; justify-content:center; gap:10px; padding:20px 0 4px; }
+.starter-chips button { display:flex; align-items:center; gap:8px; flex-shrink:0; min-height:40px; padding:8px 14px; border:1px solid var(--line); border-radius:24px; background:transparent; color:var(--muted); font-size:12px; }
+.starter-chips button:hover { background:var(--surface); color:var(--foreground); }
+.starter-chips svg { width:16px; height:16px; }
+.chat-main:not(:has([data-welcome]:only-child)) .starter-chips { display:none; }
+.composer-note { margin-top:14px; font-size:11px; color:var(--subtle); text-align:center; }
+[data-role=user] { align-items:flex-end; }
+[data-role=user] > div:first-child { background:var(--surface); color:var(--foreground); border-radius:24px; box-shadow:none; padding:12px 20px; }
+[data-role=assistant] { gap:14px; }
+[data-role=assistant] > div:first-child { background:transparent; border:0; box-shadow:none; }
+[data-role=assistant] > div:first-child svg rect:not(:first-child) { fill:var(--foreground); }
+[data-role=assistant] > div:last-child { max-width:calc(100% - 46px); }
+[data-role=assistant] > div:last-child > div:first-child { padding:0; border:0; border-radius:0; background:transparent; box-shadow:none; font-size:15px; line-height:1.85; color:var(--foreground); }
+[data-role=assistant] h2 { color:var(--foreground); }
+#chatMessages [class*="text-slate"] { color:var(--subtle); }
+#chatMessages code { background:var(--surface); color:var(--foreground); }
+#chatMessages a[class*="bg-haysBlack"] { background:var(--surface); color:var(--foreground); }
+[data-theme=dark] .text-haysRed { color:#ff8c87; }
+[data-theme=dark] [class*="border-slate-"] { border-color:var(--line); }
+[data-theme=dark] .bg-white,[data-theme=dark] .bg-slate-50,[data-theme=dark] .bg-slate-100 { background:var(--surface); }
+[data-theme=dark] [class*="text-slate-"] { color:var(--muted); }
+[data-theme=dark] .text-haysBlack { color:var(--foreground); }
+[data-theme=dark] .bg-red-50,[data-theme=dark] [class~="bg-red-50/90"],[data-theme=dark] .bg-red-100 { background:#462725; }
+[data-theme=dark] .text-red-900,[data-theme=dark] .text-red-950 { color:#ffd5d2; }
+[data-theme=dark] .border-red-200 { border-color:#87504b; }
+[data-theme=dark] :is(.bg-slate-50,.bg-slate-100,.bg-slate-200,[class~="bg-slate-50/80"]) { background:var(--surface); }
+[data-theme=dark] body.portal-page { background:var(--canvas); }
+[data-theme=dark] .sidebar-actions button { background:transparent; }
+[data-theme=dark] .sidebar-actions button:hover { background:var(--surface); }
+#newChatBtn:hover { background:var(--surface); }
+[data-theme=dark] #statusDot.bg-slate-400 { background:#a1a1a1; }
+#settingsModal > div,#confirmModal > div { background:var(--canvas); color:var(--foreground); border-color:var(--line); border-radius:18px; }
+#settingsForm input { background:var(--surface); color:var(--foreground); border-color:var(--control-line); }
+#settingsForm label,#settingsModal p,#confirmModal p { color:var(--muted); }
+#workingIndicator > div { background:transparent; color:var(--muted); border:0; box-shadow:none; }
+.hosted-notice { display:flex; justify-content:space-between; align-items:center; padding:12px 24px; color:var(--muted); background:var(--surface); font-size:13px; }
+.quiet-button { padding:8px 12px; border:1px solid var(--line); border-radius:8px; color:var(--foreground); }
+.sidebar-collapsed { grid-template-columns:0 minmax(0,1fr); }
+.sidebar-collapsed #sidebar { visibility:hidden; }
+.sidebar-backdrop { position:fixed; inset:0; background:rgb(0 0 0 / .55); z-index:35; }
+@media (max-width:1100px) { .toolbar-title > span { display:none; } .connection-status { margin-right:4px; } }
+@media (max-width:899px) {
+  .chat-layout,.sidebar-collapsed { grid-template-columns:minmax(0,1fr); }
+  #sidebar { position:fixed; inset:0 auto 0 0; width:280px; max-width:85vw; transform:translateX(-100%); visibility:hidden; transition:transform .2s ease,visibility .2s; padding-top:env(safe-area-inset-top); }
+  .sidebar-open #sidebar { transform:translateX(0); visibility:visible; }
+  .sidebar-close { display:inline-flex !important; }
+  .chat-toolbar { padding:10px 16px; height:64px; }
+  .connection-status { display:none; }
+  .hosted-toggle { display:none; }
+  .icon-button { width:40px; height:44px; min-height:44px; }
+  .toolbar-title h1 { font-size:17px; }
+  .toolbar-controls { gap:0; }
+  .toolbar-left { gap:2px; }
+  #chatFeed { padding:24px 20px; }
+  .composer-area { padding:12px 20px max(16px,env(safe-area-inset-bottom)); }
+  .welcome h2 { font-size:28px; }
+  .starter-chips { flex-wrap:wrap; gap:8px; padding-top:16px; }
+  .starter-chips button { min-height:44px; font-size:12px; }
+  #quickCoForm input:not([type=checkbox]),#quickCoForm select { font-size:16px; min-height:44px; }
+}
+@media (max-width:479px) {
+  .chat-toolbar { padding-left:8px; padding-right:8px; }
+  .toolbar-title h1 { font-size:16px; }
+  #toolbarNewChatBtn { display:none; }
+  #chatFeed { padding-left:16px; padding-right:16px; }
+  .welcome h2 { font-size:25px; letter-spacing:-.6px; }
+  .welcome-description { font-size:13px; }
+  .welcome .hays-mark { width:54px; height:35px; }
+  .composer-area { padding-left:12px; padding-right:12px; }
+  .composer-box { padding:14px 12px 12px; border-radius:24px; }
+  .composer-caption { display:none; }
+  .composer-tool { min-height:40px; }
+  #sendBtn { width:40px; height:40px; min-height:40px; }
+  .starter-chips { gap:6px; }
+  .starter-chips button { padding:8px 12px; font-size:11px; }
+  [data-role=assistant] { gap:8px; }
+  [data-role=assistant] > div:last-child { max-width:calc(100% - 40px); }
+}
+@media (max-height:650px) { #customChatView:has([data-welcome]:only-child) .chat-stage { padding-bottom:0; } .welcome .hays-mark,.welcome-eyebrow,.welcome-description { display:none; } .chat-main:has([data-welcome]:only-child) #chatFeed { padding-top:16px; padding-bottom:8px; } .starter-chips { padding-top:12px; } }
+@media (prefers-reduced-motion:reduce) { .chat-layout,#sidebar { transition:none; } }
+
+</style>
+<style>
+      #hostedFrameView { overflow-y:auto; background:var(--canvas); color:var(--foreground); }
+      .connection-help-content { width:100%; max-width:760px; padding:28px 24px 48px; margin:0 auto; font-size:14px; line-height:1.8; }
+      .connection-help-content h2 { font-size:24px; font-weight:600; letter-spacing:-.5px; margin:0 0 16px; }
+      .connection-help-content p { margin:16px 0; color:var(--muted); }
+      .connection-help-content ol { list-style:decimal; padding-left:24px; }
+      .connection-help-content li { padding:8px 0; }
+      .connection-help-content strong { color:var(--foreground); }
+      .connection-help-content code { border-radius:4px; padding:2px 6px; background:var(--surface); }
+      .connection-help-content a { color:var(--foreground); text-decoration:underline; text-underline-offset:3px; }
+    </style>
+</head>
+<body class="portal-page h-screen w-full overflow-hidden bg-slate-50 font-sans text-haysBlack antialiased">
+  <div class="chat-layout" id="chatLayout">
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+    <aside id="sidebar" class="chat-sidebar" aria-label="Change order tools">
+      <div class="sidebar-brand">
+        <div class="brand-lockup"><svg class="hays-mark" width="40" height="26" viewBox="0 0 65 42" role="img" aria-label="Hays+Sons"><rect width="14" height="42" fill="#dc2626"/><rect x="36" width="14" height="42" fill="currentColor"/><rect x="14" y="14" width="51" height="14" fill="currentColor"/></svg><div><p class="brand-wordmark">Hays+Sons</p><p class="brand-sublabel">Complete Restoration</p></div></div>
+        <button id="closeSidebarBtn" type="button" class="icon-button sidebar-close" aria-label="Close sidebar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+      </div>
+      <div class="sidebar-scroll">
+        <button id="newChatBtn" aria-label="Start a new chat" type="button" class="sidebar-new-chat"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M16 3l5 5M10 14l2-6 6-6 5 5-6 6z"/></svg><span>New chat</span></button>
+        <p class="sidebar-section-label">Workspace</p>
+        <div class="current-workspace"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg><span>Change Orders</span><span class="workspace-dot" aria-hidden="true"></span></div>
+        <details class="builder-disclosure">
+          <summary><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M16 3l5 5M10 14l2-6 6-6 5 5-6 6z"/></svg><span>Create change order</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></summary>
+          <div class="builder-card"><form id="quickCoForm" class="space-y-2.5">
+              <div>
+                <label for="qbJob" class="mb-1 block text-[11px] font-semibold uppercase tracking-wide text-slate-500">Job # or Customer</label>
+                <input
+                  id="qbJob"
+                  type="text"
+                  placeholder="e.g. F-26-0366-R or Jeff Hamilton"
+                  class="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-medium text-haysBlack outline-none transition focus:border-haysRed focus:ring-2 focus:ring-red-100"
+                />
+              </div>
+
+              <div class="grid grid-cols-2 gap-2">
+                <div>
+                  <label for="qbAmount" class="mb-1 block text-[11px] font-semibold uppercase tracking-wide text-slate-500">Amount ($)</label>
+                  <input
+                    id="qbAmount"
+                    type="number"
+                    step="0.01"
+                    placeholder="+2500 / -500"
+                    class="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-medium text-haysBlack outline-none transition focus:border-haysRed focus:ring-2 focus:ring-red-100"
+                  />
+                </div>
+                <div>
+                  <label for="qbTab" class="mb-1 block text-[11px] font-semibold uppercase tracking-wide text-slate-500">CO Tab</label>
+                  <select
+                    id="qbTab"
+                    class="w-full rounded-lg border border-slate-200 bg-white px-2.5 py-2 text-xs font-medium text-haysBlack outline-none transition focus:border-haysRed focus:ring-2 focus:ring-red-100"
+                  >
+                    <option value="">Auto Next Tab</option>
+                    <option value="CO-1">CO-01</option>
+                    <option value="CO-2">CO-02</option>
+                    <option value="CO-3">CO-03</option>
+                    <option value="CO-4">CO-04</option>
+                    <option value="CO-5">CO-05</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="qbScope" class="mb-1 block text-[11px] font-semibold uppercase tracking-wide text-slate-500">Scope Description</label>
+                <input
+                  id="qbScope"
+                  type="text"
+                  placeholder="e.g. Customer upgrade to LVP flooring"
+                  class="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-medium text-haysBlack outline-none transition focus:border-haysRed focus:ring-2 focus:ring-red-100"
+                />
+              </div>
+
+              <label class="flex cursor-pointer items-center gap-2 pt-0.5 text-xs font-medium text-slate-700">
+                <input id="qbDraftEmail" type="checkbox" class="h-4 w-4 rounded border-slate-300 accent-haysRed" />
+                <span>Also draft email to client &amp; CC DASH</span>
+              </label>
+
+              <button
+                type="submit"
+                class="w-full rounded-lg bg-haysRed px-3 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-haysRedDark active:scale-[0.99]"
+              >
+                Generate change order
+              </button>
+            </form></div>
+        </details>
+        <div class="sidebar-actions"><!-- One-Tap Quick Prompts -->
+          <section>
+            <h2 class="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-500">Quick actions</h2>
+            <div class="flex flex-col gap-1.5">
+              <button
+                type="button"
+                data-prompt="Save a Gmail draft of the last change order to the client and cc dash"
+                class="quick-prompt-btn flex items-center justify-between rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-left text-xs font-semibold text-haysBlack transition hover:border-haysRed hover:bg-red-50/50 hover:text-haysRed"
+              >
+                <span>Draft Email to Client (CC DASH)</span>
+                <span class="text-slate-500">&rarr;</span>
+              </button>
+              <button
+                type="button"
+                data-prompt="Email the last change order to the client and cc dash"
+                class="quick-prompt-btn flex items-center justify-between rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-left text-xs font-semibold text-haysBlack transition hover:border-haysRed hover:bg-red-50/50 hover:text-haysRed"
+              >
+                <span>Send Last CO to Client</span>
+                <span class="text-slate-500">&rarr;</span>
+              </button>
+              <button
+                type="button"
+                data-prefill="Check job "
+                class="prefill-prompt-btn flex items-center justify-between rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-left text-xs font-semibold text-haysBlack transition hover:border-haysCharcoal hover:bg-slate-50"
+              >
+                <span>Lookup Job &amp; Existing COs</span>
+                <span class="text-slate-500">&rarr;</span>
+              </button>
+              <button
+                type="button"
+                data-prefill="Update the original contract sum on [JOB #] to $"
+                class="prefill-prompt-btn flex items-center justify-between rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-left text-xs font-semibold text-haysBlack transition hover:border-haysCharcoal hover:bg-slate-50"
+              >
+                <span>Update Original Contract Sum (B9)</span>
+                <span class="text-slate-500">&rarr;</span>
+              </button>
+            </div>
+          </section></div>
+        <div class="sidebar-docs"><!-- Generated Files in This Session -->
+          <section>
+            <div class="mb-2 flex items-center justify-between">
+              <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Documents</h2>
+              <span id="docCountBadge" class="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-600">0</span>
+            </div>
+            <div id="sessionDocsList" class="space-y-1.5">
+              <p class="rounded-lg border border-dashed border-slate-200 bg-slate-50 px-3 py-3 text-center text-[11.5px] text-slate-500">
+                Your PDFs and job workbooks will appear here after the assistant creates them.
+              </p>
+            </div>
+          </section></div>
+      </div>
+      <div class="sidebar-footer"><span class="office-icon">FW</span><div><p>Fort Wayne</p><span>Restoration workspace</span></div></div>
+      <span id="sessionIdDisplay" class="session-id" aria-label="Chat session ID"></span>
+    </aside>
+    <div class="main-column">
+      <header class="chat-toolbar">
+        <div class="toolbar-left">
+          <button id="mobileSidebarBtn" type="button" class="icon-button" aria-label="Toggle sidebar" aria-controls="sidebar" aria-expanded="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button>
+          <div class="toolbar-title"><h1>Change Orders</h1><span>Hays Assistant</span></div>
+        </div>
+        <div class="toolbar-controls">
+          <div id="statusBadge" class="connection-status" role="status" aria-live="polite"><span id="statusDot" class="h-2 w-2 rounded-full bg-slate-400"></span><span id="statusText">Ready to connect</span></div>
+          <button id="toggleModeBtn" type="button" class="icon-button hosted-toggle" title="Connection help" aria-label="Connection help"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6m0-6L11 13M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg><span id="toggleModeLabel" class="sr-only">Connection help</span></button>
+          <button id="themeToggleBtn" type="button" class="icon-button" aria-label="Switch to light mode" aria-pressed="true" title="Switch to light mode"><span class="sun-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="moon-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 13.1A9 9 0 0 1 10.9 3.2a9 9 0 1 0 9.9 9.9Z"/></svg></span></button>
+          <button id="openSettingsBtn" type="button" class="icon-button" aria-label="Connection settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 3-.6 2-2 .8-2-.5-2 3.4L4 10v2L2.4 14l2 3.4 2-.5 2 .8.6 2h4l.6-2 2-.8 2 .5 2-3.4L18 12v-2l1.6-1.3-2-3.4-2 .5-2-.8L13 3z"/><circle cx="11" cy="11.5" r="3"/></svg></button>
+          <button id="toolbarNewChatBtn" type="button" class="icon-button" aria-label="Start a new chat"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M16 3l5 5M10 14l2-6 6-6 5 5-6 6z"/></svg></button>
+        </div>
+      </header>
+      <main id="customChatView" class="chat-main">
+        <div class="chat-stage">
+          <div id="chatFeed" class="chat-feed"><div id="chatMessages" role="log" aria-label="Change order conversation" aria-live="polite" class="messages"></div></div>
+          <div class="composer-area">
+            <div class="composer-wrap">
+              <div class="composer-box">
+                <label for="chatInput" class="sr-only">Message the change order assistant</label>
+                <textarea id="chatInput" aria-label="Message the change order assistant" rows="2" placeholder="Message Hays Assistant" class="chat-input"></textarea>
+                <div class="composer-bottom"><button type="button" class="composer-tool prefill-prompt-btn" data-prefill="Generate a change order for "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M16 3l5 5M10 14l2-6 6-6 5 5-6 6z"/></svg><span>Change order</span></button><span class="composer-caption">Job · Scope · Amount</span><button id="sendBtn" aria-label="Send message" type="button" class="send-button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button></div>
+              </div>
+              <div class="starter-chips"><button type="button" class="prefill-prompt-btn" data-prefill="Check job "><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Look up a job</span></button><button type="button" class="prefill-prompt-btn" data-prefill="Generate a change order for "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg><span>Generate a PDF</span></button><button type="button" class="quick-prompt-btn" data-prompt="Save a Gmail draft of the last change order to the client and cc dash"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M16 3l5 5M10 14l2-6 6-6 5 5-6 6z"/></svg><span>Draft client email</span></button></div>
+              <p class="composer-note">Review generated documents before sharing.</p>
+            </div>
+          </div>
+        </div>
+      </main>
+      <section id="hostedFrameView" class="hidden min-h-0 min-w-0 flex-1 flex-col" aria-labelledby="connectionHelpTitle">
+        <div class="hosted-notice"><span>Connection help</span><button id="backToCustomBtn" type="button" class="quiet-button">Back to assistant</button></div>
+        <div class="connection-help-content">
+          <h2 id="connectionHelpTitle" tabindex="-1">Connect this portal to n8n</h2>
+          <p>This HTML sends chat requests to your n8n workflow. The workflow must be published and allow requests from the browser.</p>
+          <ol>
+            <li>In n8n, open the change order workflow and <strong>publish or activate</strong> it.</li>
+            <li>Open <strong>When chat message received</strong>. Enable <strong>Make Chat Publicly Available</strong> and choose <strong>Embedded Chat</strong> for this custom interface.</li>
+            <li>In the trigger options, set <strong>Allowed Origins (CORS)</strong> to <code>*</code> to support opening this HTML directly from a file. If you host it later, you can restrict access to that website’s origin.</li>
+            <li>Copy the current <strong>production Chat URL</strong> into this portal’s <strong>Connection settings</strong>, then save and publish or activate the workflow changes.</li>
+          </ol>
+          <p>A <strong>404 “webhook is not registered”</strong> response means n8n has no active webhook at that URL. A browser network error can also come from CORS, a server error, or a network problem; it does not identify the cause by itself.</p>
+          <p>n8n can block iframe embedding. This portal does not use an iframe as a connection workaround.</p>
+          <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.chattrigger/" target="_blank" rel="noopener noreferrer">n8n Chat Trigger setup documentation ↗</a>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Connection Settings Modal -->
+  <div id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4 backdrop-blur-[1px]">
+    <div class="w-full max-w-lg rounded-lg border border-slate-200 bg-white p-5 shadow-xl">
+      <div class="mb-4 flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h2 id="settingsTitle" class="text-base font-bold text-haysBlack">Connection settings</h2>
+          <p class="text-xs text-slate-500">Pre-configured with your n8n Cloud chat webhook.</p>
+        </div>
+        <button id="closeSettingsBtn" aria-label="Close connection settings" type="button" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-haysBlack">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form id="settingsForm" class="space-y-3.5">
+        <div>
+          <label for="cfgWebhookUrl" class="mb-1 block text-xs font-bold uppercase tracking-wide text-slate-600">n8n Chat Webhook URL</label>
+          <input
+            id="cfgWebhookUrl"
+            type="url"
+            required
+            class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 font-mono text-xs text-haysBlack outline-none focus:border-haysRed focus:ring-2 focus:ring-red-100"
+          />
+        </div>
+
+        <div class="rounded-lg border border-slate-200 bg-slate-50 p-3">
+          <p class="mb-2 text-xs font-bold text-haysBlack">Optional Basic Auth (only if enabled in n8n)</p>
+          <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            <div>
+              <label for="cfgAuthUser" class="mb-1 block text-[11px] font-semibold text-slate-500">Username</label>
+              <input
+                id="cfgAuthUser"
+                type="text"
+                autocomplete="username"
+                placeholder="Leave blank if public"
+                class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs text-haysBlack outline-none focus:border-haysRed"
+              />
+            </div>
+            <div>
+              <label for="cfgAuthPass" class="mb-1 block text-[11px] font-semibold text-slate-500">Password</label>
+              <input
+                id="cfgAuthPass"
+                type="password"
+                autocomplete="current-password"
+                placeholder="Stored in session only"
+                class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs text-haysBlack outline-none focus:border-haysRed"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+          <button
+            id="resetDefaultUrlBtn"
+            type="button"
+            class="rounded-lg border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50"
+          >
+            Reset Default URL
+          </button>
+          <div class="flex items-center gap-2">
+            <button
+              id="cancelSettingsBtn"
+              type="button"
+              class="rounded-lg border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+            >
+              Cancel
+            </button>
+            <button
+              type="submit"
+              class="rounded-lg bg-haysRed px-4 py-2 text-xs font-bold text-white shadow-sm hover:bg-haysRedDark"
+            >
+              Save Settings
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Custom Confirm Modal (Replaces native confirm()) -->
+  <div id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmBody" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4 backdrop-blur-[1px]">
+    <div class="w-full max-w-sm rounded-lg border border-slate-200 bg-white p-5 shadow-xl">
+      <h3 id="confirmTitle" class="text-base font-bold text-haysBlack">Start a New Chat?</h3>
+      <p id="confirmBody" class="mt-1.5 text-xs leading-relaxed text-slate-600">
+        This clears the visible conversation and starts a fresh n8n session ID. Your saved Google Drive workbooks and PDFs remain untouched.
+      </p>
+      <div class="mt-4 flex justify-end gap-2">
+        <button
+          id="confirmCancelBtn"
+          type="button"
+          class="rounded-lg border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+        >
+          Cancel
+        </button>
+        <button
+          id="confirmOkBtn"
+          type="button"
+          class="rounded-lg bg-haysRed px-4 py-2 text-xs font-bold text-white shadow-sm hover:bg-haysRedDark"
+        >
+          Start New Chat
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container (Replaces native alert()) -->
+  <div id="toastContainer" role="status" aria-live="polite" class="pointer-events-none fixed bottom-20 right-4 z-50 flex flex-col gap-2 sm:right-6"></div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURATION & APPLICATION STATE
+    // =========================================================================
+    const DEFAULT_WEBHOOK_URL =
+      'https://spservicesincrr.app.n8n.cloud/webhook/64d60593-c904-5491-8ac5-0139f99ba138/chat';
+
+    const STORAGE_KEYS = {
+      WEBHOOK: 'hs_co_webhook_url_v3',
+      SESSION_ID: 'hs_co_session_id_v1',
+      MESSAGES: 'hs_co_messages_v1',
+      DOCS: 'hs_co_docs_v1',
+      AUTH_USER: 'hs_co_auth_user_v1',
+      AUTH_PASS: 'hs_co_auth_pass_v1',
+    };
+
+    const state = {
+      webhookUrl: DEFAULT_WEBHOOK_URL,
+      sessionId: '',
+      authUser: '',
+      authPass: '',
+      messages: [],
+      docs: [],
+      busy: false,
+      viewMode: 'custom', // 'custom' | 'help'
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    // Safe Storage Helpers (handles restricted iframe/private browsing gracefully)
+    function safeGetStorage(store, key, fallback) {
+      try {
+        const val = store.getItem(key);
+        return val !== null ? val : fallback;
+      } catch (err) {
+        return fallback;
+      }
+    }
+
+    function safeSetStorage(store, key, value) {
+      try {
+        store.setItem(key, value);
+      } catch (err) {
+        // Ignore storage quota or sandbox restrictions
+      }
+    }
+
+    function generateSessionId() {
+      return 'hs-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8);
+    }
+
+    // =========================================================================
+    // INITIALIZATION
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      loadPersistedState();
+      bindEvents();
+      initializeAppearance();
+      document.addEventListener('keydown', (event) => {
+        const modal = ['settingsModal', 'confirmModal'].map($).find(el => !el.classList.contains('hidden'));
+        if (event.key === 'Escape') {
+          if (modal) {
+            modal.id === 'settingsModal' ? closeSettingsModal() : closeConfirmModal();
+          } else if ($('mobileSidebarBtn').getAttribute('aria-expanded') === 'true') {
+            toggleSidebar(false);
+            $('mobileSidebarBtn').focus();
+          }
+        }
+        const drawer = $('chatLayout').classList.contains('sidebar-open') ? $('sidebar') : null;
+        const focusRegion = modal || drawer;
+        if (event.key === 'Tab' && focusRegion) {
+          const items = [...focusRegion.querySelectorAll('button, input, select, textarea, a[href], summary')].filter(el => !el.disabled && el.getClientRects().length);
+          const first = items[0], last = items[items.length - 1];
+          if (event.shiftKey && (document.activeElement === first || !focusRegion.contains(document.activeElement))) { event.preventDefault(); last?.focus(); }
+          if (!event.shiftKey && (document.activeElement === last || !focusRegion.contains(document.activeElement))) { event.preventDefault(); first?.focus(); }
+        }
+      });
+      renderSessionDocs();
+
+      if (state.messages.length === 0) {
+        addWelcomeBubble();
+      } else {
+        renderAllMessages();
+      }
+      updateSessionBadge();
+    });
+
+    function loadPersistedState() {
+      state.webhookUrl = safeGetStorage(localStorage, STORAGE_KEYS.WEBHOOK, DEFAULT_WEBHOOK_URL) || DEFAULT_WEBHOOK_URL;
+      state.sessionId = safeGetStorage(localStorage, STORAGE_KEYS.SESSION_ID, '') || generateSessionId();
+      safeSetStorage(localStorage, STORAGE_KEYS.SESSION_ID, state.sessionId);
+
+      state.authUser = safeGetStorage(sessionStorage, STORAGE_KEYS.AUTH_USER, '');
+      state.authPass = safeGetStorage(sessionStorage, STORAGE_KEYS.AUTH_PASS, '');
+
+      try {
+        const savedMsgs = JSON.parse(safeGetStorage(localStorage, STORAGE_KEYS.MESSAGES, '[]'));
+        if (Array.isArray(savedMsgs)) state.messages = savedMsgs.slice(-60);
+      } catch (err) {
+        state.messages = [];
+      }
+
+      try {
+        const savedDocs = JSON.parse(safeGetStorage(localStorage, STORAGE_KEYS.DOCS, '[]'));
+        if (Array.isArray(savedDocs)) state.docs = savedDocs.slice(0, 20);
+      } catch (err) {
+        state.docs = [];
+      }
+    }
+
+    function persistMessages() {
+      safeSetStorage(localStorage, STORAGE_KEYS.MESSAGES, JSON.stringify(state.messages.slice(-60)));
+    }
+
+    function persistDocs() {
+      safeSetStorage(localStorage, STORAGE_KEYS.DOCS, JSON.stringify(state.docs.slice(0, 20)));
+    }
+
+    function updateSessionBadge() {
+      $('sessionIdDisplay').textContent = state.sessionId;
+    }
+
+    // =========================================================================
+    // EVENT BINDING
+    // =========================================================================
+    function bindEvents() {
+      // Sidebar mobile controls
+      $('mobileSidebarBtn').addEventListener('click', () => toggleSidebar($('mobileSidebarBtn').getAttribute('aria-expanded') !== 'true'));
+      $('closeSidebarBtn').addEventListener('click', () => toggleSidebar(false));
+      $('sidebarBackdrop').addEventListener('click', () => toggleSidebar(false));
+
+      // Chat input & send button
+      const input = $('chatInput');
+      $('sendBtn').addEventListener('click', () => handleSend());
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && !e.shiftKey) {
+          e.preventDefault();
+          handleSend();
+        }
+      });
+      input.addEventListener('input', () => {
+        input.style.height = 'auto';
+        input.style.height = Math.min(input.scrollHeight, 144) + 'px';
+      });
+
+      // Quick CO Builder Form
+      $('quickCoForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        submitQuickCoForm();
+      });
+
+      // One-tap quick send prompts
+      document.querySelectorAll('.quick-prompt-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const prompt = btn.getAttribute('data-prompt');
+          if (prompt) {
+            toggleSidebar(false);
+            switchToCustomView();
+            handleSend(prompt);
+          }
+        });
+      });
+
+      // Prefill prompt shortcuts
+      document.querySelectorAll('.prefill-prompt-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const text = btn.getAttribute('data-prefill') || '';
+          toggleSidebar(false);
+          switchToCustomView();
+          const inputEl = $('chatInput');
+          inputEl.value = text;
+          inputEl.focus();
+          inputEl.dispatchEvent(new Event('input'));
+        });
+      });
+
+      // New Chat with custom modal confirmation
+      $('newChatBtn').addEventListener('click', () => {
+        openConfirmModal(() => resetConversation());
+      });
+      $('confirmCancelBtn').addEventListener('click', closeConfirmModal);
+
+      // Switch between the conversation and connection setup help.
+      $('toggleModeBtn').addEventListener('click', () => {
+        if (state.viewMode === 'custom') showConnectionHelp();
+        else switchToCustomView();
+      });
+      $('backToCustomBtn').addEventListener('click', switchToCustomView);
+
+      // Settings modal
+      $('openSettingsBtn').addEventListener('click', openSettingsModal);
+      $('closeSettingsBtn').addEventListener('click', closeSettingsModal);
+      $('cancelSettingsBtn').addEventListener('click', closeSettingsModal);
+      $('resetDefaultUrlBtn').addEventListener('click', () => {
+        $('cfgWebhookUrl').value = DEFAULT_WEBHOOK_URL;
+      });
+      $('settingsForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const url = $('cfgWebhookUrl').value.trim();
+        if (!/^https?:\/\//i.test(url)) {
+          showToast('Webhook URL must start with http:// or https://', 'error');
+          return;
+        }
+        state.webhookUrl = url;
+        state.authUser = $('cfgAuthUser').value.trim();
+        state.authPass = $('cfgAuthPass').value;
+
+        safeSetStorage(localStorage, STORAGE_KEYS.WEBHOOK, state.webhookUrl);
+        safeSetStorage(sessionStorage, STORAGE_KEYS.AUTH_USER, state.authUser);
+        safeSetStorage(sessionStorage, STORAGE_KEYS.AUTH_PASS, state.authPass);
+
+closeSettingsModal();
+        showToast('Connection settings saved.', 'success');
+      });
+    }
+
+    function toggleSidebar(open, focus = true) {
+      const mobile = window.matchMedia('(max-width: 899px)').matches;
+      $('chatLayout').classList.toggle('sidebar-open', mobile && open);
+      $('chatLayout').classList.toggle('sidebar-collapsed', !mobile && !open);
+      $('mobileSidebarBtn').setAttribute('aria-expanded', String(open));
+      $('sidebar').inert = !open;
+      $('sidebarBackdrop').classList.toggle('hidden', !mobile || !open);
+      if (mobile) {
+        document.querySelector('.main-column').inert = open;
+        if (focus) {
+          if (open) $('closeSidebarBtn').focus();
+          else $('mobileSidebarBtn').focus();
+        }
+      }
+    }
+
+    function initializeAppearance() {
+      const toggle = $('themeToggleBtn');
+      function refreshThemeControl() {
+        const dark = document.documentElement.dataset.theme !== 'light';
+        toggle.setAttribute('aria-pressed', String(dark));
+        toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+        toggle.title = toggle.getAttribute('aria-label');
+        document.querySelector('meta[name="theme-color"]').content = dark ? '#212121' : '#ffffff';
+      }
+      toggle.addEventListener('click', () => {
+        const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        safeSetStorage(localStorage, 'hs_chat_theme_v1', theme);
+        refreshThemeControl();
+      });
+      $('toolbarNewChatBtn').addEventListener('click', () => openConfirmModal(() => resetConversation()));
+      const narrow = window.matchMedia('(max-width: 899px)');
+      const syncSidebar = () => { document.querySelector('.main-column').inert = false; toggleSidebar(!narrow.matches, false); };
+      narrow.addEventListener('change', syncSidebar);
+      syncSidebar();
+      refreshThemeControl();
+    }
+
+    function showConnectionHelp() {
+      state.viewMode = 'help';
+      $('customChatView').classList.add('hidden');
+      $('hostedFrameView').classList.remove('hidden');
+      $('hostedFrameView').classList.add('flex');
+      $('toggleModeLabel').textContent = 'Assistant';
+      $('toggleModeBtn').setAttribute('aria-label', 'Back to assistant');
+      $('toggleModeBtn').title = 'Back to assistant';
+      $('connectionHelpTitle').focus();
+    }
+
+    function switchToCustomView() {
+      state.viewMode = 'custom';
+      $('hostedFrameView').classList.add('hidden');
+      $('hostedFrameView').classList.remove('flex');
+      $('customChatView').classList.remove('hidden');
+      $('toggleModeLabel').textContent = 'Connection help';
+      $('toggleModeBtn').setAttribute('aria-label', 'Connection help');
+      $('toggleModeBtn').title = 'Connection help';
+    }
+
+    // =========================================================================
+    // QUICK CO FORM BUILDER -> SENDS CLEAN ONE-SHOT PROMPT TO N8N
+    // =========================================================================
+    function submitQuickCoForm() {
+      if (state.busy) {
+        showToast('Please wait for the current request to finish.', 'info');
+        return;
+      }
+
+      const job = $('qbJob').value.trim();
+      const rawAmt = $('qbAmount').value.trim();
+      const scope = $('qbScope').value.trim();
+      const coTab = $('qbTab').value;
+      const draftEmail = $('qbDraftEmail').checked;
+
+      if (!job) {
+        showToast('Enter a Job # or customer name first.', 'error');
+        $('qbJob').focus();
+        return;
+      }
+      if (!scope && !rawAmt) {
+        showToast('Enter a scope description or dollar amount.', 'error');
+        $('qbScope').focus();
+        return;
+      }
+
+      const parts = ['Generate a change order for ' + job];
+      if (rawAmt !== '') {
+        const num = Number(rawAmt);
+        const signed = num >= 0 ? '+$' + Math.abs(num).toFixed(2) : '-$' + Math.abs(num).toFixed(2);
+        parts.push('for ' + signed);
+      }
+      if (scope) {
+        parts.push('— ' + scope);
+      }
+      if (coTab) {
+        parts.push('(' + coTab + ')');
+      }
+      if (draftEmail) {
+        parts.push('and save a Gmail draft to the client and cc dash');
+      }
+
+      const prompt = parts.join(' ');
+      toggleSidebar(false);
+      switchToCustomView();
+      handleSend(prompt);
+
+      // Clear scope & amount for rapid next entry while keeping Job # ready
+      $('qbAmount').value = '';
+      $('qbScope').value = '';
+    }
+
+    // =========================================================================
+    // N8N CHAT WEBHOOK COMMUNICATION
+    // =========================================================================
+    async function handleSend(overrideText) {
+      if (state.busy) return;
+      const inputEl = $('chatInput');
+      const text = overrideText !== undefined ? String(overrideText).trim() : inputEl.value.trim();
+      if (!text) return;
+
+      if (overrideText === undefined) {
+        inputEl.value = '';
+        inputEl.style.height = 'auto';
+      }
+
+      // Append & persist user message
+      const userMsg = { role: 'user', text, time: nowTimeLabel() };
+      state.messages.push(userMsg);
+      persistMessages();
+      appendMessageToDom(userMsg);
+
+      setBusy(true);
+      setConnectionStatus('working', 'Working…');
+
+      try {
+        const headers = {
+          'Content-Type': 'application/json',
+          Accept: 'application/json, text/plain, */*',
+        };
+
+        if (state.authUser) {
+          headers.Authorization = 'Basic ' + btoa(state.authUser + ':' + state.authPass);
+        }
+
+        const response = await fetch(state.webhookUrl, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            action: 'sendMessage',
+            sessionId: state.sessionId,
+            chatInput: text,
+          }),
+        });
+
+        const rawBody = await response.text();
+
+        if (!response.ok) {
+          if (response.status === 401 || response.status === 403) {
+            setConnectionStatus('error', 'Auth Required');
+            renderErrorCard(
+              'Authentication Required (HTTP ' + response.status + ')',
+              'Your n8n Chat Trigger has authentication enabled. Click Settings below to enter your Basic Auth username and password.',
+              true
+            );
+            return;
+          }
+          if (response.status === 404) {
+            setConnectionStatus('error', 'Webhook unavailable');
+            renderErrorCard(
+              'Chat webhook unavailable (HTTP 404)',
+              'Publish or activate the workflow in n8n, enable Make Chat Publicly Available, and confirm that the production Chat URL matches Connection settings. A 404 can mean the workflow is inactive or the URL is no longer correct.',
+              true
+            );
+            return;
+          }
+          throw new Error('HTTP ' + response.status + ': ' + rawBody.slice(0, 220));
+        }
+
+        const replyText = extractReplyText(rawBody);
+        setConnectionStatus('ready', 'Connected');
+
+        const botMsg = { role: 'assistant', text: replyText, time: nowTimeLabel() };
+        state.messages.push(botMsg);
+        persistMessages();
+        collectDocsFromText(replyText);
+        appendMessageToDom(botMsg);
+      } catch (err) {
+        setConnectionStatus('error', 'Connection Blocked');
+        const msg = err && err.message ? err.message : String(err);
+        const isCorsLike = /failed to fetch|networkerror|load failed|cors/i.test(msg);
+
+        if (isCorsLike) {
+          renderErrorCard(
+            'Could not connect to n8n',
+            'The browser does not reveal whether this was an inactive webhook, a server error, CORS, or a network problem. Publish or activate the workflow, verify the production Chat URL in Connection settings, and check Allowed Origins (CORS) in the Chat Trigger. Use Connection help for the setup steps.',
+            true
+          );
+        } else {
+          renderErrorCard('Could Not Reach n8n Agent', msg, true);
+        }
+      } finally {
+        setBusy(false);
+      }
+    }
+
+    /**
+     * Parses n8n Chat Trigger responses across object, array, streaming NDJSON, or plain-text formats.
+     */
+    function extractReplyText(rawBody) {
+      const trimmed = String(rawBody || '').trim();
+      if (!trimmed) return 'The agent completed with an empty response.';
+
+      // Try standard JSON object/array
+      try {
+        const parsed = JSON.parse(trimmed);
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          const first = parsed[0];
+          return String(first.output || first.text || first.message || first.response || JSON.stringify(first));
+        }
+        if (parsed && typeof parsed === 'object') {
+          return String(parsed.output || parsed.text || parsed.message || parsed.response || JSON.stringify(parsed));
+        }
+        return String(parsed);
+      } catch (e) {
+        // Check for n8n streaming NDJSON chunks ({"type":"item","content":"..."})
+        const lines = trimmed.split(/\r?\n/).filter(Boolean);
+        const streamedParts = [];
+        for (const line of lines) {
+          try {
+            const obj = JSON.parse(line);
+            if (obj && typeof obj === 'object') {
+              if (obj.content !== undefined) streamedParts.push(String(obj.content));
+              else if (obj.output !== undefined) streamedParts.push(String(obj.output));
+              else if (obj.text !== undefined) streamedParts.push(String(obj.text));
+            }
+          } catch (_) {
+            // Non-JSON line
+          }
+        }
+        if (streamedParts.length > 0) return streamedParts.join('');
+        return trimmed;
+      }
+    }
+
+    // =========================================================================
+    // MESSAGE RENDERING, MARKDOWN & DOCUMENT EXTRACTION
+    // =========================================================================
+    function addWelcomeBubble() {
+      const welcome = document.createElement('div');
+      welcome.dataset.welcome = 'true';
+      welcome.className = 'welcome';
+      welcome.innerHTML = '<svg class="hays-mark" width="40" height="26" viewBox="0 0 65 42" role="img" aria-label="Hays+Sons"><rect width="14" height="42" fill="#dc2626"/><rect x="36" width="14" height="42" fill="currentColor"/><rect x="14" y="14" width="51" height="14" fill="currentColor"/></svg><p class="welcome-eyebrow">HAYS+SONS · FORT WAYNE</p><h2>What are we working on?</h2><p class="welcome-description">A scope change, a client follow-up, a job to look up.<br>Let’s take care of it.</p>';
+      $('chatMessages').appendChild(welcome);
+    }
+
+    function renderAllMessages() {
+      $('chatMessages').innerHTML = '';
+      state.messages.forEach((m) => appendMessageToDom(m));
+      scrollFeedToBottom();
+    }
+
+    function appendMessageToDom(msg) {
+      const container = $('chatMessages');
+      if (!msg.isWelcome) container.querySelector('[data-welcome]')?.remove();
+      const wrapper = document.createElement('div');
+      wrapper.dataset.role = msg.role;
+      if (msg.isWelcome) wrapper.dataset.welcome = 'true';
+
+      if (msg.role === 'user') {
+        wrapper.className = 'flex w-full flex-col items-end';
+        wrapper.innerHTML =
+          '<div class="max-w-[85%] rounded-lg rounded-br-sm bg-haysRed px-4 py-3 text-sm leading-relaxed text-white shadow-sm sm:max-w-[75%]">' +
+            escapeHtml(msg.text).replace(/\n/g, '<br />') +
+          '</div>' +
+          '<span class="mt-1 px-1 text-[10.5px] font-medium text-slate-500">' + escapeHtml(msg.time || '') + '</span>';
+      } else {
+        const { html, pdfUrls, sheetUrls, draftUrls } = renderRichMarkdown(msg.text);
+
+        let actionButtonsHtml = '';
+        if (pdfUrls.length || sheetUrls.length || draftUrls.length) {
+          actionButtonsHtml += '<div class="mt-3 flex flex-wrap gap-2 border-t border-slate-100 pt-3">';
+          pdfUrls.forEach((url, i) => {
+            actionButtonsHtml +=
+              '<a target="_blank" rel="noopener noreferrer" href="' + escapeAttr(url) + '" ' +
+              'class="inline-flex items-center gap-1.5 rounded-lg bg-haysRed px-3.5 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-haysRedDark">' +
+                '<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>' +
+                '<span>Open Draft PDF' + (pdfUrls.length > 1 ? ' #' + (i + 1) : '') + '</span>' +
+              '</a>';
+          });
+          sheetUrls.forEach((url) => {
+            actionButtonsHtml +=
+              '<a target="_blank" rel="noopener noreferrer" href="' + escapeAttr(url) + '" ' +
+              'class="inline-flex items-center gap-1.5 rounded-lg bg-haysBlack px-3.5 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-black">' +
+                '<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>' +
+                '<span>Open Job Workbook</span>' +
+              '</a>';
+          });
+          draftUrls.forEach((url) => {
+            actionButtonsHtml +=
+              '<a target="_blank" rel="noopener noreferrer" href="' + escapeAttr(url) + '" ' +
+              'class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-bold text-haysBlack transition hover:border-haysBlack hover:bg-slate-50">' +
+                '<span>Open Gmail Drafts</span>' +
+              '</a>';
+          });
+          actionButtonsHtml += '</div>';
+        }
+
+        // Contextual follow-up chips whenever a CO PDF was just returned
+        let followupChipsHtml = '';
+        if (pdfUrls.length > 0 && !msg.isWelcome) {
+          followupChipsHtml =
+            '<div class="mt-2.5 flex flex-wrap gap-1.5">' +
+              '<button type="button" onclick="handleSend(\'Save a Gmail draft of that change order to the client and cc dash\')" ' +
+              'class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11.5px] font-semibold text-slate-700 transition hover:border-haysRed hover:bg-red-50 hover:text-haysRed">' +
+                'Draft Email to Client (CC DASH)' +
+              '</button>' +
+              '<button type="button" onclick="handleSend(\'Email that change order to the client and cc dash\')" ' +
+              'class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11.5px] font-semibold text-slate-700 transition hover:border-haysRed hover:bg-red-50 hover:text-haysRed">' +
+                'Send Email Now (CC DASH)' +
+              '</button>' +
+            '</div>';
+        }
+
+        wrapper.className = 'flex w-full items-start gap-2.5';
+        wrapper.innerHTML =
+          '<div class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-white shadow-sm">' +
+            '<svg width="24" height="16" viewBox="0 0 65 42" role="img" aria-label="Hays+Sons assistant" class="shrink-0" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="14" height="42" fill="#DC2626"/><rect x="36" y="0" width="14" height="42" fill="#1A1A1A"/><rect x="14" y="14" width="51" height="14" fill="#1A1A1A"/></svg>' +
+          '</div>' +
+          '<div class="min-w-0 max-w-[90%] flex-1 sm:max-w-[85%]">' +
+            '<div class="rounded-lg rounded-tl-sm border border-slate-200 bg-white px-4 py-3.5 text-sm leading-relaxed text-haysBlack shadow-sm">' +
+              '<div class="space-y-1.5 break-words">' + html + '</div>' +
+              actionButtonsHtml +
+              followupChipsHtml +
+            '</div>' +
+            '<span class="mt-1 inline-block px-1 text-[10.5px] font-medium text-slate-500">' + escapeHtml(msg.time || '') + '</span>' +
+          '</div>';
+      }
+
+      container.appendChild(wrapper);
+      scrollFeedToBottom();
+    }
+
+    function renderErrorCard(title, details, showActions) {
+      const container = $('chatMessages');
+      const wrapper = document.createElement('div');
+      wrapper.className = 'flex w-full items-start gap-2.5';
+      wrapper.innerHTML =
+        '<div class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-red-100 text-haysRed font-bold text-xs">!</div>' +
+        '<div class="min-w-0 flex-1 rounded-lg border border-red-200 bg-red-50/90 p-4 text-xs leading-relaxed text-red-950 shadow-sm">' +
+          '<div class="font-bold text-haysRed text-sm">' + escapeHtml(title) + '</div>' +
+          '<p class="mt-1 text-red-900">' + escapeHtml(details) + '</p>' +
+          (showActions
+            ? '<div class="mt-3 flex flex-wrap gap-2">' +
+                '<button type="button" onclick="openSettingsModal()" class="rounded-lg bg-haysBlack px-3 py-2 text-xs font-bold text-white hover:bg-black">Open Settings</button>' +
+                '<button type="button" onclick="showConnectionHelp()" class="rounded-lg bg-haysRed px-3 py-2 text-xs font-bold text-white hover:bg-haysRedDark">Connection help</button>' +
+              '</div>'
+            : '') +
+        '</div>';
+      container.appendChild(wrapper);
+      scrollFeedToBottom();
+    }
+
+    function renderRichMarkdown(rawText) {
+      const text = String(rawText || '');
+      const pdfUrls = [];
+      const sheetUrls = [];
+      const draftUrls = [];
+
+      // Collect Drive PDF, Sheets, and Gmail links cleanly
+      const allUrls = text.match(/https?:\/\/[^\s)\]>'"]+/g) || [];
+      allUrls.forEach((rawUrl) => {
+        const clean = rawUrl.replace(/[.,;]+$/, '');
+        if (clean.includes('drive.google.com/file/d/') && !pdfUrls.includes(clean)) {
+          pdfUrls.push(clean);
+        } else if (clean.includes('docs.google.com/spreadsheets/d/') && !sheetUrls.includes(clean)) {
+          sheetUrls.push(clean);
+        } else if (clean.includes('mail.google.com') && !draftUrls.includes(clean)) {
+          draftUrls.push(clean);
+        }
+      });
+
+      const lines = text.split(/\r?\n/);
+      const out = [];
+      let inList = false;
+
+      for (const line of lines) {
+        const trimmed = line.trim();
+
+        if (!trimmed) {
+          if (inList) {
+            out.push('</ul>');
+            inList = false;
+          }
+          continue;
+        }
+
+        // Headings
+        const hMatch = trimmed.match(/^#{1,4}\s+(.+)$/);
+        if (hMatch) {
+          if (inList) { out.push('</ul>'); inList = false; }
+          out.push('<h2 class="text-[15px] font-bold text-haysBlack pt-1">' + formatInline(hMatch[1]) + '</h2>');
+          continue;
+        }
+
+        // Bullet items
+        const liMatch = trimmed.match(/^[-*•]\s+(.+)$/);
+        if (liMatch) {
+          if (!inList) {
+            out.push('<ul class="list-disc space-y-1 pl-5 text-[13.5px]">');
+            inList = true;
+          }
+          out.push('<li>' + formatInline(liMatch[1]) + '</li>');
+          continue;
+        }
+
+        if (inList) {
+          out.push('</ul>');
+          inList = false;
+        }
+        out.push('<p>' + formatInline(trimmed) + '</p>');
+      }
+
+      if (inList) out.push('</ul>');
+
+      return { html: out.join(''), pdfUrls, sheetUrls, draftUrls };
+    }
+
+    function formatInline(raw) {
+      let s = escapeHtml(raw);
+      // Markdown links [label](url) -> protected placeholder so raw URL linker won't double-wrap
+      const linkTokens = [];
+      s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, label, url) => {
+        const idx = linkTokens.length;
+        linkTokens.push(
+          '<a target="_blank" rel="noopener noreferrer" href="' + url + '" class="font-semibold text-haysRed underline decoration-red-300 underline-offset-2 hover:text-haysRedDark">' + label + '</a>'
+        );
+        return '@@LINK_' + idx + '@@';
+      });
+
+      // Raw URLs
+      s = s.replace(/(https?:\/\/[^\s<]+)/g, (match) => {
+        const clean = match.replace(/[.,;]+$/, '');
+        const suffix = match.slice(clean.length);
+        return (
+          '<a target="_blank" rel="noopener noreferrer" href="' + clean + '" class="font-semibold text-haysRed underline decoration-red-300 underline-offset-2 hover:text-haysRedDark">' + clean + '</a>' + suffix
+        );
+      });
+
+      // Inline code
+      s = s.replace(/`([^`]+)`/g, '<code class="rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-xs text-haysBlack">$1</code>');
+      // Bold
+      s = s.replace(/\*\*([^*]+)\*\*/g, '<strong class="font-bold text-haysBlack">$1</strong>');
+
+      // Restore markdown link tokens
+      s = s.replace(/@@LINK_(\d+)@@/g, (_, idx) => linkTokens[Number(idx)] || '');
+      return s;
+    }
+
+    function collectDocsFromText(text) {
+      const urls = String(text || '').match(/https?:\/\/[^\s)\]>'"]+/g) || [];
+      const jobMatch = String(text || '').match(/\b[A-Z]-\d{2}-\d{4}-[A-Z0-9]+\b/i);
+      const coMatch = String(text || '').match(/\bCO-0?[1-5]\b/i);
+      const labelPrefix = [jobMatch ? jobMatch[0].toUpperCase() : '', coMatch ? coMatch[0].toUpperCase() : ''].filter(Boolean).join(' • ');
+
+      let changed = false;
+      urls.forEach((raw) => {
+        const clean = raw.replace(/[.,;]+$/, '');
+        let type = null;
+        if (clean.includes('drive.google.com/file/d/')) type = 'PDF';
+        else if (clean.includes('docs.google.com/spreadsheets/d/')) type = 'Sheet';
+        if (!type) return;
+
+        if (!state.docs.some((d) => d.url === clean)) {
+          state.docs.unshift({
+            type,
+            url: clean,
+            label: labelPrefix ? labelPrefix + ' ' + type : 'Change Order ' + type,
+            time: nowTimeLabel(),
+          });
+          changed = true;
+        }
+      });
+
+      if (changed) {
+        state.docs = state.docs.slice(0, 20);
+        persistDocs();
+        renderSessionDocs();
+      }
+    }
+
+    function renderSessionDocs() {
+      const list = $('sessionDocsList');
+      $('docCountBadge').textContent = state.docs.length;
+      if (state.docs.length === 0) {
+        list.innerHTML =
+          '<p class="rounded-lg border border-dashed border-slate-200 bg-slate-50 px-3 py-3 text-center text-[11.5px] text-slate-500">' +
+            'Your PDFs and job workbooks will appear here after the assistant creates them.' +
+          '</p>';
+        return;
+      }
+
+      list.innerHTML = state.docs
+        .map((d) => {
+          const badgeCls = d.type === 'PDF'
+            ? 'bg-red-50 text-haysRed border-red-200'
+            : 'bg-slate-100 text-haysBlack border-slate-200';
+          return (
+            '<a target="_blank" rel="noopener noreferrer" href="' + escapeAttr(d.url) + '" ' +
+            'class="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs transition hover:border-haysRed hover:bg-red-50/40">' +
+              '<div class="min-w-0">' +
+                '<div class="truncate font-semibold text-haysBlack">' + escapeHtml(d.label) + '</div>' +
+                '<div class="text-[10.5px] text-slate-500">' + escapeHtml(d.time) + '</div>' +
+              '</div>' +
+              '<span class="shrink-0 rounded-md border px-1.5 py-0.5 text-[10px] font-bold ' + badgeCls + '">' + escapeHtml(d.type) + '</span>' +
+            '</a>'
+          );
+        })
+        .join('');
+    }
+
+    // =========================================================================
+    // BUSY INDICATOR, MODALS & TOASTS
+    // =========================================================================
+    let statusTimer = null;
+    const WORKING_STEPS = [
+      'Connecting to Hays + Sons AI Agent...',
+      'Checking Open Jobs & Drive workbooks...',
+      'Updating template & verifying formulas...',
+      'Finalizing PDF & links...',
+    ];
+
+    function setBusy(isBusy) {
+      state.busy = isBusy;
+      $('sendBtn').disabled = isBusy;
+
+      const existing = $('workingIndicator');
+      if (existing) existing.remove();
+      if (statusTimer) {
+        clearInterval(statusTimer);
+        statusTimer = null;
+      }
+
+      if (isBusy) {
+        const row = document.createElement('div');
+        row.id = 'workingIndicator';
+        row.className = 'flex w-full items-start gap-2.5';
+        row.innerHTML =
+          '<div class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-white shadow-sm">' +
+            '<div class="h-4 w-4 animate-spin rounded-full border-2 border-slate-200 border-t-haysRed"></div>' +
+          '</div>' +
+          '<div class="inline-flex items-center gap-2.5 rounded-lg rounded-tl-sm border border-slate-200 bg-white px-4 py-3 text-xs font-semibold text-slate-600 shadow-sm">' +
+            '<span id="workingStepText">' + WORKING_STEPS[0] + '</span>' +
+          '</div>';
+        $('chatMessages').appendChild(row);
+        scrollFeedToBottom();
+
+        let stepIdx = 0;
+        statusTimer = setInterval(() => {
+          stepIdx = Math.min(stepIdx + 1, WORKING_STEPS.length - 1);
+          const el = $('workingStepText');
+          if (el) el.textContent = WORKING_STEPS[stepIdx];
+        }, 2600);
+      }
+    }
+
+    function setConnectionStatus(kind, label) {
+      const dot = $('statusDot');
+      $('statusText').textContent = label;
+      dot.className = 'h-2 w-2 rounded-full ' + (
+        kind === 'error' ? 'bg-haysRed' :
+        kind === 'working' ? 'bg-amber-500 animate-pulse' :
+        'bg-emerald-500'
+      );
+    }
+
+    let settingsReturnFocus = null;
+    function openSettingsModal() {
+      settingsReturnFocus = document.activeElement;
+      $('cfgWebhookUrl').value = state.webhookUrl;
+      $('cfgAuthUser').value = state.authUser;
+      $('cfgAuthPass').value = state.authPass;
+      $('settingsModal').classList.remove('hidden');
+      $('settingsModal').classList.add('flex');
+      $('cfgWebhookUrl').focus();
+    }
+
+    function closeSettingsModal() {
+      $('settingsModal').classList.add('hidden');
+      $('settingsModal').classList.remove('flex');
+      settingsReturnFocus?.focus();
+    }
+
+    let pendingConfirmAction = null;
+    let confirmReturnFocus = null;
+    function openConfirmModal(onConfirm) {
+      confirmReturnFocus = document.activeElement;
+      pendingConfirmAction = onConfirm;
+      $('confirmModal').classList.remove('hidden');
+      $('confirmModal').classList.add('flex');
+      $('confirmCancelBtn').focus();
+      $('confirmOkBtn').onclick = () => {
+        const fn = pendingConfirmAction;
+        closeConfirmModal();
+        if (typeof fn === 'function') fn();
+      };
+    }
+
+    function closeConfirmModal() {
+      pendingConfirmAction = null;
+      $('confirmModal').classList.add('hidden');
+      $('confirmModal').classList.remove('flex');
+      confirmReturnFocus?.focus();
+    }
+
+    function resetConversation() {
+      state.sessionId = generateSessionId();
+      state.messages = [];
+      safeSetStorage(localStorage, STORAGE_KEYS.SESSION_ID, state.sessionId);
+      persistMessages();
+      updateSessionBadge();
+      $('chatMessages').innerHTML = '';
+      addWelcomeBubble();
+showToast('Started a fresh chat session.', 'info');
+    }
+
+    function showToast(message, type) {
+      const container = $('toastContainer');
+      const el = document.createElement('div');
+      const colorCls =
+        type === 'error' ? 'bg-haysRed text-white' :
+        type === 'success' ? 'bg-emerald-700 text-white' :
+        'bg-haysBlack text-white';
+      el.className = 'pointer-events-auto rounded-lg px-4 py-2.5 text-xs font-semibold shadow-lg transition ' + colorCls;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.classList.add('opacity-0');
+        setTimeout(() => el.remove(), 250);
+      }, 3000);
+    }
+
+    function scrollFeedToBottom() {
+      const feed = $('chatFeed');
+      feed.scrollTop = feed.scrollHeight;
+    }
+
+    function nowTimeLabel() {
+      return new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+    }
+
+    function escapeHtml(s) {
+      return String(s === null || s === undefined ? '' : s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function escapeAttr(s) {
+      return escapeHtml(s).replace(/'/g, '&#39;');
+    }
+  </script>
+</body>
+</html>

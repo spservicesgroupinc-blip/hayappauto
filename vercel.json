@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "api/chat.ts": {
+      "maxDuration": 300
+    },
+    "api/health.ts": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
